@@ -1,90 +1,5 @@
 [
   {
-    "date": "25 October 2026",
-    "opportunities": [
-      {
-        "name": "E-Asistan",
-        "emoji": "🛒",
-        "oneLiner": "AI agents for automated, personalized e-commerce customer support.",
-        "sector": "E-commerce / AI SaaS",
-        "score": 90,
-        "inspired_by": "Daytona",
-        "real_example": "Daytona - $1B valuation, FirstMark backing",
-        "tr_status": "E-commerce growing 30%/yr, mobile-first population, high inflation driving need for cost-saving.",
-        "tr_idea": "Develop AI-powered conversational agents for Turkish e-commerce sites, handling queries, returns, and personalized recommendations in Turkish. This will significantly reduce operational costs for businesses.",
-        "mvp": "A chatbot for frequently asked questions, order tracking, and basic product inquiries for a few pilot e-commerce clients.",
-        "target": "Small to medium-sized e-commerce businesses in Turkey.",
-        "revenue": "Subscription-based SaaS, tiered by volume of interactions or features.",
-        "risks": "Ensuring high accuracy in Turkish, user adoption by businesses, potential competition from global players.",
-        "why_now": "Exploding e-commerce growth and high operational costs make AI automation critical for profitability in Turkey."
-      },
-      {
-        "name": "Anadolia AI",
-        "emoji": "🇹🇷",
-        "oneLiner": "Building unbiased, culturally-aware AI models for Turkish language.",
-        "sector": "AI / Language Tech",
-        "score": 88,
-        "inspired_by": "Flapping Airplanes",
-        "real_example": "Flapping Airplanes - $1B raise at $6B valuation",
-        "tr_status": "Turkish is a unique, agglutinative language; existing global models often perform poorly or carry biases.",
-        "tr_idea": "Develop or fine-tune large language models and generative AI specifically on Turkish datasets, ensuring cultural nuance and reducing biases. This will provide robust AI foundations for local applications across industries.",
-        "mvp": "A Turkish-optimized LLM accessible via API for text generation and summarization, demonstrating superior performance compared to general models.",
-        "target": "Turkish enterprises, media, government, and educational institutions requiring high-quality localized AI.",
-        "revenue": "API usage fees, custom model training, licensing of foundational models.",
-        "risks": "High R&D costs, challenges in acquiring diverse Turkish datasets, scarcity of deep AI research talent.",
-        "why_now": "Growing AI adoption in Turkey demands robust, locally relevant AI foundations to avoid imported biases and inefficiencies."
-      },
-      {
-        "name": "FabrikBot",
-        "emoji": "🤖",
-        "oneLiner": "Robotic automation for Turkish manufacturing, increasing efficiency.",
-        "sector": "Industrial Robotics / AI",
-        "score": 87,
-        "inspired_by": "Warp Science",
-        "real_example": "Warp Science - automating wet labs with robots",
-        "tr_status": "Strong manufacturing base (automotive, textiles, food), but high inflation makes labor costs a challenge.",
-        "tr_idea": "Offer robotic solutions integrated with AI for process automation in specific Turkish manufacturing sectors, like quality control or assembly. This will drastically reduce operational costs and improve competitiveness.",
-        "mvp": "A robotic arm system with vision AI for automated quality inspection or pick-and-place tasks in a pilot factory, showcasing ROI.",
-        "target": "Mid-to-large Turkish manufacturing companies across various industries.",
-        "revenue": "Hardware sales, recurring software/AI subscriptions, maintenance, and integration services.",
-        "risks": "High upfront investment for clients, complexity of integration into existing factory setups, need for skilled robotics engineers.",
-        "why_now": "Turkish manufacturing needs to boost efficiency and cut costs to remain competitive amidst high inflation, making automation a clear value proposition."
-      },
-      {
-        "name": "LiquiTR",
-        "emoji": "💰",
-        "oneLiner": "Platform for Turkish startup employees to sell early shares.",
-        "sector": "FinTech / Startup Ecosystem",
-        "score": 82,
-        "inspired_by": "Carta and NewView",
-        "real_example": "Carta and NewView partner to let employees sell shares early",
-        "tr_status": "Growing startup ecosystem, but liquidity options for early employees are scarce, leading to long waits for exits.",
-        "tr_idea": "Create a secure and compliant platform for employees of Turkish growth-stage startups to sell a portion of their vested equity. This provides much-needed early liquidity, similar to more mature markets.",
-        "mvp": "A curated platform connecting employees from a few partner unicorn/growth-stage Turkish startups with pre-vetted local and international accredited investors.",
-        "target": "Employees of well-funded Turkish startups, accredited angel investors, family offices.",
-        "revenue": "Transaction fees charged to both sellers and buyers, potential due diligence fees.",
-        "risks": "Navigating complex regulatory compliance, accurate startup valuation challenges, finding sufficient demand from investors.",
-        "why_now": "As the Turkish startup ecosystem matures, providing liquidity options is crucial to attract and retain top talent, mirroring global best practices."
-      },
-      {
-        "name": "Yasal AI",
-        "emoji": "⚖️",
-        "oneLiner": "AI assistant for Turkish legal document review and compliance.",
-        "sector": "LegalTech / AI SaaS",
-        "score": 89,
-        "inspired_by": "Legora",
-        "real_example": "Legora - $550M Series E at $8.8B valuation",
-        "tr_status": "Turkish legal system has its complexities, and legal services can be expensive; businesses seek cost-effective solutions due to high inflation.",
-        "tr_idea": "Develop an AI-driven platform tailored to Turkish law, offering automated contract analysis, legal research, and regulatory compliance checks. This will significantly reduce legal operational costs for businesses and law firms.",
-        "mvp": "A web application that can analyze Turkish commercial contracts for key clauses, potential risks, and compliance with basic Turkish commercial law, providing summaries.",
-        "target": "Law firms, corporate legal departments, SMEs in Turkey.",
-        "revenue": "Subscription-based SaaS, tiered by document volume, features, and number of users.",
-        "risks": "Ensuring absolute legal accuracy and managing liability, maintaining data security and confidentiality, convincing legal professionals to adopt AI tools.",
-        "why_now": "High inflation pushes Turkish businesses to drastically cut operational costs, making AI-powered legal solutions an attractive and necessary investment for efficiency."
-      }
-    ]
-  },
-  {
     "date": "27 October 2026",
     "opportunities": [
       {
@@ -2546,6 +2461,91 @@
         "revenue": "Subscription-based (tiered by asset size), consulting for custom model integration.",
         "risks": "Data sensitivity and security, complex regulatory environment, convincing conservative institutions to adopt new tech.",
         "why_now": "Recent bank failures globally and Turkey's high inflation environment demand advanced tools for financial stability."
+      }
+    ]
+  },
+  {
+    "date": "29 November 2026",
+    "opportunities": [
+      {
+        "name": "Industrial Robot Training Hub",
+        "emoji": "🤖",
+        "oneLiner": "Train industrial workers for advanced robotics integration.",
+        "sector": "Industrial Automation, Education",
+        "score": 90,
+        "inspired_by": "NEURA",
+        "real_example": "NEURA - planning a robot training gym in Spain",
+        "tr_status": "Turkey has a robust manufacturing base with increasing automation needs but a gap in specialized robotics training for the existing workforce.",
+        "tr_idea": "Establish state-of-the-art 'robot training gyms' across industrial zones, offering hands-on courses for programming, operating, and maintaining industrial robots. Focus on upskilling existing factory workers and new engineers for Industry 4.0 adoption.",
+        "mvp": "A single training center in a major industrial city (e.g., Kocaeli, Bursa) offering certification courses on common industrial robot brands (KUKA, ABB, Fanuc).",
+        "target": "Manufacturing companies, industrial workers, engineering students.",
+        "revenue": "Course fees, corporate training packages, government grants for workforce development.",
+        "risks": "High initial setup cost for robots, competition from vocational schools, rapid tech changes requiring constant curriculum updates.",
+        "why_now": "Turkey's manufacturing sector is rapidly industrializing and needs skilled labor to remain competitive globally."
+      },
+      {
+        "name": "Çoklu-İş (Multi-Job) App",
+        "emoji": "🛵",
+        "oneLiner": "Maximize gig economy earnings across multiple platforms.",
+        "sector": "Gig Economy, SaaS, Logistics",
+        "score": 92,
+        "inspired_by": "Instacart, DoorDash, Gridwise",
+        "real_example": "Gridwise - provides data for gig workers; various optimizer apps exist in other markets.",
+        "tr_status": "Turkey has a rapidly growing e-commerce sector and a large, mobile-first population with many engaged in the gig economy across multiple platforms.",
+        "tr_idea": "Develop a mobile app allowing Turkish gig workers (couriers, drivers) to seamlessly manage jobs from Instacart-like, DoorDash-like, and local platforms. Features include route optimization, earnings tracking, expense management, and performance analytics to maximize income.",
+        "mvp": "A mobile app integrating with 2-3 major local delivery/ride-sharing platforms for job aggregation and basic income/expense tracking.",
+        "target": "Freelance couriers, ride-share drivers, delivery workers in major Turkish cities.",
+        "revenue": "Freemium model (basic features free, premium analytics/optimization tools paid monthly subscription), affiliate partnerships with insurance/finance providers.",
+        "risks": "API access limitations from gig platforms, data privacy concerns, competition from in-house platform tools.",
+        "why_now": "High inflation drives workers to seek maximum earnings, and growing e-commerce increases the number of multi-platform gig workers."
+      },
+      {
+        "name": "Türkiye AI Trust (TAIT)",
+        "emoji": "🛡️",
+        "oneLiner": "Ensure AI systems are safe, ethical, and compliant.",
+        "sector": "AI, Cybersecurity, Consulting",
+        "score": 88,
+        "inspired_by": "DeepSeek",
+        "real_example": "DeepSeek - pays for outside test of AI safety.",
+        "tr_status": "As AI adoption accelerates in Turkey, particularly in critical sectors like finance and manufacturing, the need for robust AI safety, ethics, and compliance frameworks is growing.",
+        "tr_idea": "Establish an independent auditing firm specializing in AI safety, bias detection, and ethical compliance for Turkish companies deploying AI systems. Offer testing services to ensure AI models do not 'escape human control' or exhibit discriminatory behavior, aligning with future global regulations.",
+        "mvp": "A consulting service offering AI risk assessments, bias audits, and compliance checks for foundational AI models or critical enterprise AI deployments.",
+        "target": "Turkish banks, manufacturing firms, government agencies, and tech startups developing or implementing AI.",
+        "revenue": "Project-based consulting fees, annual certification subscriptions, specialized training workshops for AI teams.",
+        "risks": "Scarcity of highly specialized AI ethics experts, difficulty in quantifying ROI for clients, evolving regulatory landscape.",
+        "why_now": "The global push for AI regulation and increasing AI adoption in Turkey creates an immediate need for trust and safety assurance."
+      },
+      {
+        "name": "Akıllı Çekirdek (Smart Core)",
+        "emoji": "🧠",
+        "oneLiner": "Affordable, energy-efficient AI inference for local industries.",
+        "sector": "AI Hardware, Manufacturing, IoT",
+        "score": 87,
+        "inspired_by": "Nvidia",
+        "real_example": "Nvidia - chip financing for AI; other specialized AI accelerators (e.g., for edge computing).",
+        "tr_status": "Turkey has a strong manufacturing base, but AI adoption is often hindered by the high cost and import dependency of specialized AI hardware, with high inflation exacerbating this.",
+        "tr_idea": "Design and manufacture cost-effective, energy-efficient AI inference hardware modules (e.g., smaller, specialized chips or boards) or optimized software libraries specifically for edge computing applications in Turkish manufacturing and IoT. Focus on use cases like predictive maintenance, quality control, and robotic vision, reducing reliance on expensive foreign GPUs.",
+        "mvp": "A prototype AI inference module optimized for a specific industrial application (e.g., defect detection on a production line) and accompanying software SDK.",
+        "target": "Small to medium-sized manufacturing enterprises, industrial automation companies, smart city projects in Turkey.",
+        "revenue": "Sale of hardware modules, licensing of optimized software libraries, custom integration services.",
+        "risks": "Intense competition from global tech giants, high R&D costs, supply chain challenges for components, need for strong local talent.",
+        "why_now": "High inflation and the need for cost-efficient solutions drive demand for locally developed, affordable AI hardware for industrial automation."
+      },
+      {
+        "name": "Tedarik Zinciri Kontrol (Supply Chain Control)",
+        "emoji": "🌍",
+        "oneLiner": "Streamline ESG and compliance for Turkish manufacturing supply chains.",
+        "sector": "Supply Chain, SaaS, Manufacturing",
+        "score": 89,
+        "inspired_by": "OpenAI/Apple",
+        "real_example": "Various supply chain visibility platforms (e.g., EcoVadis for sustainability ratings).",
+        "tr_status": "Turkey's manufacturing sector is a key exporter, requiring adherence to international ESG and compliance standards, yet many SMEs lack tools for efficient supplier monitoring.",
+        "tr_idea": "Develop a SaaS platform for Turkish manufacturers to manage Environmental, Social, and Governance (ESG) compliance, contract management, and overall transparency with their suppliers. This helps them meet international standards, mitigate risks, and streamline auditing processes, appealing to cost-conscious businesses.",
+        "mvp": "A web-based platform allowing manufacturers to onboard suppliers, track key compliance documents, manage basic ESG questionnaires, and generate audit-ready reports.",
+        "target": "Export-oriented Turkish manufacturing SMEs, large enterprises with complex supply chains.",
+        "revenue": "Tiered subscription model based on the number of suppliers/features, premium consulting for integration and advanced reporting.",
+        "risks": "Data integration challenges with various supplier systems, resistance to change from traditional businesses, evolving global ESG regulations requiring constant platform updates.",
+        "why_now": "Growing global pressure for ethical and sustainable supply chains, combined with Turkey's export focus, makes compliance management a critical and attractive SaaS offering."
       }
     ]
   }
