@@ -1,90 +1,5 @@
 [
   {
-    "date": "29 October 2026",
-    "opportunities": [
-      {
-        "name": "Bulut Kalkan",
-        "emoji": "🛡️",
-        "oneLiner": "Cloud security and cost optimization for Turkish businesses.",
-        "sector": "Cybersecurity, Cloud SaaS",
-        "score": 90,
-        "inspired_by": "Upwind",
-        "real_example": "Upwind - raises $400M after walking away from Datadog acquisition offer",
-        "tr_status": "Turkish businesses are increasingly adopting cloud, but often lack robust security and cost management, especially SMEs.",
-        "tr_idea": "Develop a localized, cost-effective SaaS platform providing cloud security posture management (CSPM) and optimization tools. Focus on compliance with local data regulations and easy integration with major cloud providers.",
-        "mvp": "A dashboard for AWS/Azure users to identify critical security misconfigurations and suggest immediate cost-saving opportunities.",
-        "target": "Turkish SMEs and mid-market enterprises using public cloud infrastructure.",
-        "revenue": "Tiered subscription model based on cloud spend or number of monitored cloud accounts.",
-        "risks": "Trust in a new cybersecurity provider, competition from global players, integration complexity.",
-        "why_now": "High inflation pushes businesses to seek cost-saving tools, coupled with increasing cyber threats and cloud adoption."
-      },
-      {
-        "name": "Akıllı Hesap",
-        "emoji": "📈",
-        "oneLiner": "Measure AI ROI and build agents for Turkish businesses.",
-        "sector": "AI, Enterprise SaaS",
-        "score": 88,
-        "inspired_by": "Anthropic",
-        "real_example": "Anthropic - just launched tools to show companies what their AI spending is buying",
-        "tr_status": "Turkish companies are experimenting with AI but struggle to quantify its business impact and integrate it effectively.",
-        "tr_idea": "Provide an AI platform enabling Turkish businesses to track AI expenditure vs. tangible ROI, alongside low-code tools for deploying localized AI agents for common business processes.",
-        "mvp": "A web platform for tracking AI tool subscriptions, usage, and a simple templated builder for internal FAQ chatbots in Turkish.",
-        "target": "Turkish enterprises and growing tech companies leveraging AI solutions.",
-        "revenue": "Subscription tiers based on AI spend managed or number of active AI agents/users.",
-        "risks": "Difficulty in accurately measuring AI ROI, competition from global low-code platforms, AI talent availability.",
-        "why_now": "Rapid AI adoption creates a strong need for clear ROI measurement and practical, localized AI deployment tools."
-      },
-      {
-        "name": "Endüstriyel Pazaryeri",
-        "emoji": "🏭",
-        "oneLiner": "Specialized B2B marketplace for Turkish manufacturing supply chains.",
-        "sector": "Manufacturing, E-commerce, Supply Chain",
-        "score": 92,
-        "inspired_by": "Re:Build",
-        "real_example": "Re:Build - which spun out Slate Auto, raises $2.1B",
-        "tr_status": "Turkey has a robust manufacturing sector, but supply chains are often fragmented and less digitalized, despite e-commerce growth.",
-        "tr_idea": "Create a verticalized B2B e-commerce platform for a key Turkish manufacturing sector (e.g., automotive spare parts or textile components). Facilitate efficient procurement, sales, and supply chain visibility for local businesses.",
-        "mvp": "A marketplace for automotive spare parts manufacturers and repair shops, allowing verified listings, order placement, and basic inventory tracking.",
-        "target": "Turkish small to medium-sized manufacturers and their industrial suppliers/buyers.",
-        "revenue": "Transaction fees, premium supplier memberships, value-added services like logistics or financing.",
-        "risks": "Network effects challenge (onboarding both buyers and sellers), trust issues in B2B transactions, existing entrenched relationships.",
-        "why_now": "Strong e-commerce growth and a push for industrial digitalization make this ripe for improving supply chain efficiency in a high-inflation environment."
-      },
-      {
-        "name": "Lokanta Rehberim",
-        "emoji": "🍽️",
-        "oneLiner": "AI-powered personalized local discovery for Turkish consumers.",
-        "sector": "Consumer Tech, Local Services, AI",
-        "score": 87,
-        "inspired_by": "TikTok",
-        "real_example": "TikTok - expands into restaurant guides with ‘Must Eat’ feature",
-        "tr_status": "Turkish consumers are mobile-first and seek personalized recommendations, but existing platforms often lack deep local nuance or AI personalization.",
-        "tr_idea": "Develop a mobile-first AI platform offering hyper-personalized recommendations for restaurants, cafes, and local shops in Turkish cities, integrating user preferences, reviews, and real-time deals.",
-        "mvp": "A mobile app for Istanbul, providing AI-curated 'Must Try' lists for restaurants based on user taste profiles and trending local spots.",
-        "target": "Urban Turkish consumers (especially Gen Z and Millennials) seeking dining and local experiences.",
-        "revenue": "Local business advertising, sponsored listings, premium user features (e.g., exclusive deals).",
-        "risks": "Competition from global giants (Google Maps, Foursquare), data privacy concerns, building a strong local content base.",
-        "why_now": "Mobile-first population, strong e-commerce growth, and demand for personalized content create an opportunity for a localized discovery platform."
-      },
-      {
-        "name": "Akıllı Doldur",
-        "emoji": "✍️",
-        "oneLiner": "AI autofills complex Turkish forms from user data.",
-        "sector": "Productivity, AI, Consumer SaaS",
-        "score": 89,
-        "inspired_by": "Chrome’s AI-powered Autofill",
-        "real_example": "Chrome’s AI-powered Autofill can now dig through your Gmail to fill out forms",
-        "tr_status": "Filling out online forms (government, banking, e-commerce) in Turkey can be tedious, with specific local data requirements.",
-        "tr_idea": "Create an AI assistant (browser extension/mobile app) that intelligently recognizes and fills complex Turkish online forms using securely stored user data, documents, and email information.",
-        "mvp": "A browser extension that, with user permission, extracts common PII (T.C. Kimlik No, address, phone) from linked Gmail/local documents to autofill Turkish government and e-commerce forms.",
-        "target": "Individual Turkish consumers and small business owners frequently dealing with online administrative tasks.",
-        "revenue": "Freemium model (basic autofill free, advanced features like document scanning/secure storage paid), premium subscription for businesses.",
-        "risks": "Data privacy and security concerns, accuracy of AI, user trust in sharing sensitive information, browser compatibility.",
-        "why_now": "High inflation drives demand for efficiency tools, mobile-first users expect seamless digital experiences, and AI capabilities are now mature enough for practical form recognition."
-      }
-    ]
-  },
-  {
     "date": "30 October 2026",
     "opportunities": [
       {
@@ -2546,6 +2461,91 @@
         "revenue": "Annual/monthly subscription fees based on data volume processed or number of users/systems monitored.",
         "risks": "Complexity of legal frameworks, ensuring data security of the compliance tool itself, accuracy of AI anonymization.",
         "why_now": "Increasing privacy regulations and public awareness make robust data protection a critical, yet often complex, requirement for Turkish businesses."
+      }
+    ]
+  },
+  {
+    "date": "03 December 2026",
+    "opportunities": [
+      {
+        "name": "TurkShipBot",
+        "emoji": "🤖",
+        "oneLiner": "AI welding robotics for Turkish shipyards and heavy industry",
+        "sector": "Industrial Automation",
+        "score": 92,
+        "inspired_by": "Novarc and Valstad",
+        "real_example": "Novarc and Valstad team up to bring AI welding robots to US shipbuilding",
+        "tr_status": "Turkey has a massive, globally competitive shipbuilding and defense manufacturing sector facing skilled labor shortages.",
+        "tr_idea": "Deploy computer vision-guided AI welding robots to local shipyards in Tuzla and Yalova. This significantly cuts labor costs and improves weld quality for heavy exporters.",
+        "mvp": "Weld-seam detection computer vision software integrated with imported robotic arms.",
+        "target": "Turkish shipyards and defense manufacturers",
+        "revenue": "Hardware-as-a-service (HaaS) with monthly software subscription fees",
+        "risks": "High initial hardware import costs and skepticism from traditional welding masters.",
+        "why_now": "Global supply chain shifts make Turkish manufacturing prime for automated efficiency upgrades."
+      },
+      {
+        "name": "GüvenToy AI",
+        "emoji": "🧸",
+        "oneLiner": "Safety-certified AI toy vetting and compliance platform for e-commerce",
+        "sector": "RetailTech / Compliance",
+        "score": 88,
+        "inspired_by": "Amazon",
+        "real_example": "Amazon removes AI toys from unapproved brands after safety tests",
+        "tr_status": "Turkey's e-commerce is booming by 30% yearly, flooded with unverified imported smart toys.",
+        "tr_idea": "Build a compliance audit and certification platform for local marketplaces like Trendyol and Hepsiburada to screen AI-embedded toys for privacy and safety risks.",
+        "mvp": "Automated API scanner testing toy firmware and data privacy compliance.",
+        "target": "Turkish e-commerce giants and toy importers",
+        "revenue": "SaaS per-item testing fee and marketplace verification badge subscription",
+        "risks": "Rapidly changing regulations and pushing sellers to gray-market channels.",
+        "why_now": "Global crackdowns on unsafe AI toys mean Turkish regulators will soon follow suit."
+      },
+      {
+        "name": "InfraRent TR",
+        "emoji": "☁️",
+        "oneLiner": "High-performance AI compute rental marketplace utilizing local data centers",
+        "sector": "Cloud Infrastructure",
+        "score": 85,
+        "inspired_by": "Meta",
+        "real_example": "Meta nears deals worth tens of billions to rent Google’s AI chips",
+        "tr_status": "High inflation and currency depreciation make direct purchasing of Nvidia hardware extremely prohibitive for Turkish startups.",
+        "tr_idea": "Create a localized GPU-sharing and rental platform aggregating idle server capacity from Turkish enterprises to lease out affordably.",
+        "mvp": "Containerized GPU orchestration dashboard with local TRY billing.",
+        "target": "Turkish AI startups and university research labs",
+        "revenue": "Pay-per-hour compute rental commission",
+        "risks": "Difficulty securing high-end Nvidia chips due to global allocation constraints.",
+        "why_now": "Soaring cloud costs and inflation make localized, cost-effective AI training infrastructure urgent."
+      },
+      {
+        "name": "FoundryScale",
+        "emoji": "🏭",
+        "oneLiner": "Automated micro-foundry software for rapid hardware prototyping",
+        "sector": "DeepTech / Manufacturing",
+        "score": 90,
+        "inspired_by": "Rangeview",
+        "real_example": "Rangeview lands $43M from Sequoia to build a second automated foundry",
+        "tr_status": "Turkey's robust SME manufacturing base lacks automated rapid-prototyping facilities for advanced components.",
+        "tr_idea": "Establish a digitally automated prototyping foundry in Anatolia controlled entirely by AI scheduling and robotic tooling.",
+        "mvp": "Web portal where engineers upload CAD files for instant AI manufacturability checks and automated milling.",
+        "target": "Turkish hardware startups and white-goods manufacturers",
+        "revenue": "Per-part manufacturing fee with express delivery tiers",
+        "risks": "High capital expenditure needed for industrial machinery setup.",
+        "why_now": "Global brands are near-shoring production to Turkey, demanding faster local prototyping."
+      },
+      {
+        "name": "SentioWell",
+        "emoji": "🧠",
+        "oneLiner": "AI-driven employee burnout and wellbeing tracking for corporate retention",
+        "sector": "HRTech",
+        "score": 86,
+        "inspired_by": "Anthropic",
+        "real_example": "Anthropic says how people use Claude tracks wellbeing more than how much",
+        "tr_status": "High inflation and intense work environments drive high white-collar burnout and turnover in Turkish tech companies.",
+        "tr_idea": "Analyze corporate text patterns and tool usage workflows to anonymously measure workplace stress and burnout without invasive surveillance.",
+        "mvp": "Slack/Teams integration analyzing communication tone and workload distribution metrics.",
+        "target": "Turkish holding companies and software scale-ups",
+        "revenue": "Per-employee-per-month (PEPM) SaaS subscription",
+        "risks": "Employee pushback regarding privacy concerns over workplace monitoring.",
+        "why_now": "Rising economic stress makes employee retention and mental wellness critical for Turkish HR leaders."
       }
     ]
   }
