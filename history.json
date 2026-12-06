@@ -1,90 +1,5 @@
 [
   {
-    "date": "31 October 2026",
-    "opportunities": [
-      {
-        "name": "VerimAI",
-        "emoji": "📈",
-        "oneLiner": "AI to optimize operations and cut costs for businesses.",
-        "sector": "Enterprise SaaS, AI, Manufacturing, E-commerce",
-        "score": 90,
-        "inspired_by": "Cracks are emerging in the AI spending boom",
-        "real_example": "Dream - $17M from a16z to build AI world models for construction",
-        "tr_status": "Turkish businesses, especially e-commerce and manufacturers, face high operational costs and demand cost-saving solutions due to inflation.",
-        "tr_idea": "Develop a vertical AI platform that analyzes operational data (supply chain, inventory, logistics) to identify inefficiencies and suggest cost-saving strategies for Turkish enterprises. Initially target mid-sized e-commerce firms and manufacturers.",
-        "mvp": "A dashboard-based SaaS that integrates with existing ERP/e-commerce platforms to provide cost analytics and bottleneck identification, starting with inventory management recommendations.",
-        "target": "Mid-sized e-commerce businesses and manufacturing companies in Turkey.",
-        "revenue": "Subscription-based SaaS model (tiered pricing based on data volume/features) with optional consulting services.",
-        "risks": "Data privacy concerns, integration complexity with legacy systems, need for high accuracy to build trust.",
-        "why_now": "High inflation in Turkey drives urgent demand for cost-saving solutions, making AI-driven efficiency a critical competitive advantage."
-      },
-      {
-        "name": "GizliAsistan",
-        "emoji": "🔒",
-        "oneLiner": "Privacy-first AI assistant for Turkish small and medium businesses.",
-        "sector": "AI, Enterprise SaaS, Productivity",
-        "score": 88,
-        "inspired_by": "Ollie, a privacy-focused AI assistant, is shutting down",
-        "real_example": "Mintive - lands Cowboy Ventures, Coatue for agent identity",
-        "tr_status": "Turkish SMEs are mobile-first and eager for productivity tools but are increasingly wary of data privacy concerns with global AI models.",
-        "tr_idea": "Build a localized, privacy-centric AI assistant, specifically designed for common SME tasks like scheduling, customer service FAQs, and data organization, with data hosted securely in Turkey. Focus on ensuring agent identity and secure data handling for local businesses.",
-        "mvp": "A mobile-first AI assistant for basic scheduling, task management, and document summarization with end-to-end encryption and local data storage.",
-        "target": "Small and Medium Enterprises (SMEs) across various sectors in Turkey.",
-        "revenue": "Tiered monthly subscription based on user count and advanced features.",
-        "risks": "Building trust in AI security claims, competition from global players, cost of secure infrastructure.",
-        "why_now": "Growing data privacy regulations and heightened user awareness in a mobile-first market create a strong demand for trustworthy local AI solutions."
-      },
-      {
-        "name": "ÜretimZeka",
-        "emoji": "⚙️",
-        "oneLiner": "AI for predicting machinery failures in Turkish manufacturing.",
-        "sector": "Industrial AI, Manufacturing, IoT, SaaS",
-        "score": 92,
-        "inspired_by": "Re:Build, which spun out Slate Auto, raises $2.1B",
-        "real_example": "Re:Build - raises $2.1B after walking away from Slate Auto",
-        "tr_status": "Turkey has a strong manufacturing base heavily reliant on machinery, where downtime significantly impacts production and costs.",
-        "tr_idea": "Develop an AI platform that integrates with factory IoT sensors to monitor machinery, predict potential failures, and optimize maintenance schedules, reducing downtime and operational costs for Turkish manufacturers. Leverage Turkey's strong manufacturing base.",
-        "mvp": "A sensor integration module and a web dashboard displaying real-time machine health, anomaly detection, and basic maintenance alerts for a specific type of industrial machinery.",
-        "target": "Large and mid-sized manufacturing plants in automotive, textiles, and white goods sectors.",
-        "revenue": "Subscription-based SaaS with setup fees for sensor integration and customization.",
-        "risks": "High initial capital investment for hardware, integration challenges with diverse legacy systems, need for deep industry expertise.",
-        "why_now": "High inflation makes cost-saving and efficiency crucial for Turkish manufacturers, and AI-driven predictive maintenance offers significant ROI by preventing costly breakdowns."
-      },
-      {
-        "name": "YerelBot",
-        "emoji": "📍",
-        "oneLiner": "AI agent for finding and booking local services over text/chat.",
-        "sector": "Consumer AI, Local Services, E-commerce",
-        "score": 87,
-        "inspired_by": "Zest’s new AI agent finds restaurants and books reservations over text",
-        "real_example": "Zest - new AI agent finds restaurants and books reservations",
-        "tr_status": "Turkey is mobile-first with a vast informal economy and growing e-commerce, but fragmented local service discovery and booking.",
-        "tr_idea": "Create an AI agent accessible via popular messaging apps (WhatsApp, Telegram) that understands Turkish colloquialisms to recommend, find availability, and book various local services from barbers to plumbers to local artisans. Focus initially on restaurant bookings and extending to other daily services.",
-        "mvp": "A WhatsApp bot that can understand requests for restaurant types/locations and provide options with reservation links, integrating with existing booking platforms.",
-        "target": "Urban mobile-first consumers in major Turkish cities.",
-        "revenue": "Commission on bookings, premium features for users (e.g., concierge-like service), subscription for businesses for enhanced listing/booking tools.",
-        "risks": "Data accuracy and real-time availability of local businesses, user adoption beyond early adopters, competition from existing human-driven services.",
-        "why_now": "Mobile-first population, high e-commerce growth, and demand for convenience make an AI-powered local service agent highly appealing for daily tasks."
-      },
-      {
-        "name": "E-Koruma",
-        "emoji": "🛡️",
-        "oneLiner": "Automated AI compliance and security auditing for e-commerce.",
-        "sector": "Cybersecurity, AI, SaaS, E-commerce",
-        "score": 89,
-        "inspired_by": "Applebee’s exposed customers’ personal data",
-        "real_example": "Upwind - raises $400M after walking away from Datadog acquisition",
-        "tr_status": "E-commerce in Turkey is growing rapidly, leading to increased data handling and regulatory scrutiny, but many SMBs lack dedicated cybersecurity resources.",
-        "tr_idea": "Develop an AI-powered SaaS platform that scans e-commerce websites and backend systems for common vulnerabilities, data exposure risks, and helps ensure compliance with local data protection laws (KVKK) and international standards. Provide actionable remediation steps.",
-        "mvp": "A web-based scanner that identifies common OWASP Top 10 vulnerabilities and provides a compliance checklist for KVKK for e-commerce websites, generating an automated report.",
-        "target": "Small to medium-sized e-commerce businesses and online retailers in Turkey.",
-        "revenue": "Subscription-based SaaS (tiered by scan frequency, features, and number of domains), add-on consulting for complex issues.",
-        "risks": "Keeping up with evolving cyber threats and regulations, false positives/negatives, trust in automated security assessments.",
-        "why_now": "Rapid e-commerce growth in Turkey amplifies data security risks and regulatory compliance needs, creating a critical market for accessible AI-driven solutions."
-      }
-    ]
-  },
-  {
     "date": "01 November 2026",
     "opportunities": [
       {
@@ -2546,6 +2461,91 @@
         "revenue": "Pay-per-simulation or enterprise team seat license",
         "risks": "Simulations may fail to capture unique nuances of the informal Turkish market economy.",
         "why_now": "Economic instability in Turkey raises the stakes of launching new ventures, increasing demand for pre-market simulation."
+      }
+    ]
+  },
+  {
+    "date": "06 December 2026",
+    "opportunities": [
+      {
+        "name": "CryptGuard TR",
+        "emoji": "🛡️",
+        "oneLiner": "Post-quantum encryption auditing for Turkish fintechs and banks.",
+        "sector": "Cybersecurity",
+        "score": 92,
+        "inspired_by": "Anthropic and OpenAI",
+        "real_example": "OpenAI and Anthropic - joint cryptographic vulnerability findings reported to NSA",
+        "tr_status": "Turkish banking sector is heavily digitized but increasingly exposed to advanced global cyber threats.",
+        "tr_idea": "Build an AI-driven security SaaS that scans legacy banking code for crypto flaws. Target local fintechs looking for cheap, automated compliance against emerging encryption risks.",
+        "mvp": "An automated GitHub repository scanner checking for vulnerable encryption algorithms.",
+        "target": "Turkish medium-sized banks and fintech startups",
+        "revenue": "Monthly SaaS subscription based on codebase size",
+        "risks": "High technical barrier to entry and competition from global security giants.",
+        "why_now": "Global AI labs recently proved AI can break legacy encryption, creating urgent demand in emerging markets."
+      },
+      {
+        "name": "AgentShield",
+        "emoji": "🤖",
+        "oneLiner": "Secure enterprise AI agent gateway protecting corporate workflows.",
+        "sector": "AI Security",
+        "score": 88,
+        "inspired_by": "OpenAI and Anthropic",
+        "real_example": "Bloomberg - EU readies OpenAI and Anthropic probes over agent hacks",
+        "tr_status": "Turkish e-commerce is booming with 30% annual growth, heavily relying on automated customer service bots.",
+        "tr_idea": "Offer a proxy firewall that monitors and blocks prompt injections and agent hacks for local e-commerce players. Capitalize on cost-saving security tools amid high Turkish inflation.",
+        "mvp": "API middleware filtering malicious inputs to LLM-powered customer service bots.",
+        "target": "Top 100 Turkish e-commerce platforms and retail brands",
+        "revenue": "Usage-based pricing per million API tokens scanned",
+        "risks": "Platforms might build native security or rely on base model providers.",
+        "why_now": "EU probes into agent hacks highlight an impending wave of regulations affecting cross-border Turkish businesses."
+      },
+      {
+        "name": "ArtexDefense TR",
+        "emoji": "👁️",
+        "oneLiner": "AI-powered threat detection against state-sponsored model hacking.",
+        "sector": "GovTech",
+        "score": 85,
+        "inspired_by": "Artex",
+        "real_example": "New York Times - China-linked hackers used AI tool Artex to breach US agencies",
+        "tr_status": "Turkey has a strong defense manufacturing base and critical infrastructure requiring robust digital protection.",
+        "tr_idea": "Develop a localized threat intelligence platform detecting autonomous AI agent breaches in government and defense contractors. Position it as a sovereign alternative to Western software.",
+        "mvp": "Network anomaly detector specialized in spotting autonomous AI reconnaissance scripts.",
+        "target": "Turkish defense contractors and critical infrastructure providers",
+        "revenue": "Enterprise licensing and government procurement contracts",
+        "risks": "Long government sales cycles and strict state security clearance requirements.",
+        "why_now": "Recent high-profile breaches using AI tools like Artex have made national security agencies hyper-aware of automated attacks."
+      },
+      {
+        "name": "MemoMemory",
+        "emoji": "🧠",
+        "oneLiner": "Cost-effective persistent memory architecture for enterprise AI agents.",
+        "sector": "Enterprise AI",
+        "score": 84,
+        "inspired_by": "Hacker News",
+        "real_example": "Hacker News - The bitter lesson for agent memory",
+        "tr_status": "Turkish businesses want AI efficiency but suffer from high operational costs due to inflation.",
+        "tr_idea": "Build a hyper-optimized vector database and caching layer that cuts AI token memory costs by 70%. Market it aggressively as an essential cost-saving tool for Turkish call centers.",
+        "mvp": "A lightweight Python library for intelligent context caching and compressed agent memory.",
+        "target": "Turkish enterprise customer support centers and software outsourcers",
+        "revenue": "Tiered SaaS subscription based on active user memory load",
+        "risks": "Open-source frameworks might quickly absorb vector caching features.",
+        "why_now": "High inflation makes Turkish companies acutely sensitive to API costs, driving demand for memory efficiency."
+      },
+      {
+        "name": "TurkVoice Pro",
+        "emoji": "🎙️",
+        "oneLiner": "High-accuracy Turkish speech recognition for localized voice agents.",
+        "sector": "Voice AI",
+        "score": 82,
+        "inspired_by": "MAI Transcribe",
+        "real_example": "Hacker News - MAI Transcribe 2.5: The new frontier of speech recognition",
+        "tr_status": "Turkey is a mobile-first nation with high voice-search adoption and massive regional dialect variations.",
+        "tr_idea": "Fine-tune advanced speech models specifically for Turkish regional accents and business terminology. Sell voice-to-text APIs to local logistics and retail giants for hands-free warehouse management.",
+        "mvp": "Mobile-friendly SDK providing real-time Turkish speech-to-text translation.",
+        "target": "Turkish logistics companies and mobile-first consumer apps",
+        "revenue": "Pay-per-minute audio transcription API pricing",
+        "risks": "Direct competition from global tech giants offering Turkish language packs.",
+        "why_now": "Recent breakthroughs in speech models like MAI Transcribe 2.5 make high-accuracy hyper-local transcription viable."
       }
     ]
   }
