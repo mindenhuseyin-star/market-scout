@@ -1,90 +1,5 @@
 [
   {
-    "date": "01 November 2026",
-    "opportunities": [
-      {
-        "name": "AI Eko Asistan",
-        "emoji": "💰",
-        "oneLiner": "AI agent for cost-saving business operations.",
-        "sector": "Business Software (SaaS), AI",
-        "score": 85,
-        "inspired_by": "Zest",
-        "real_example": "Zest’s new AI agent finds restaurants and books reservations over text.",
-        "tr_status": "Turkish SMEs face high operational costs due to inflation, making efficiency tools critical.",
-        "tr_idea": "Develop an AI assistant tailored for Turkish SMEs to automate tasks like expense tracking, basic HR queries, and vendor communication. Focus on mobile-first interaction via WhatsApp or local messaging apps.",
-        "mvp": "WhatsApp-based AI assistant for expense categorization and basic financial reporting.",
-        "target": "Small to medium-sized businesses in Turkey (5-50 employees).",
-        "revenue": "Subscription-based SaaS, tiered pricing based on features/users.",
-        "risks": "Low AI adoption among traditional SMEs, data privacy concerns for sensitive business info.",
-        "why_now": "High inflation and growing digital adoption make cost-saving AI solutions highly attractive."
-      },
-      {
-        "name": "Tedarik Zinciri SüperUygulama",
-        "emoji": "🔗",
-        "oneLiner": "B2B Super App for Turkish manufacturing & services.",
-        "sector": "E-commerce, Logistics, SaaS",
-        "score": 85,
-        "inspired_by": "TikTok",
-        "real_example": "From restaurant guides to payments, here’s how TikTok is building a super app.",
-        "tr_status": "Turkey has a strong manufacturing base and high mobile usage, but B2B operations often lack integrated digital platforms.",
-        "tr_idea": "Create a mobile-first super app that connects manufacturers, suppliers, and service providers with integrated logistics, payment, and communication features. Enable B2B e-commerce and tender management.",
-        "mvp": "Platform for localized supplier discovery and secure payment processing for manufacturing inputs.",
-        "target": "Manufacturing companies, their suppliers, and associated logistics/service providers.",
-        "revenue": "Transaction fees, premium listings, subscription for advanced features.",
-        "risks": "Network effect dependency, strong competition from existing B2B platforms or direct sales.",
-        "why_now": "Rapid e-commerce growth and mobile-first population create fertile ground for an integrated B2B platform."
-      },
-      {
-        "name": "Modüler AI Veri Merkezi",
-        "emoji": "⚡",
-        "oneLiner": "Mass-producible, energy-efficient modular AI data centers.",
-        "sector": "Infrastructure, Manufacturing, AI",
-        "score": 85,
-        "inspired_by": "Nscale",
-        "real_example": "Nvidia weighs playing the cosigner for Nscale’s AI data center in West Virginia.",
-        "tr_status": "Turkey's strong manufacturing base can be leveraged for hardware production, but AI infrastructure is still nascent.",
-        "tr_idea": "Design and manufacture standardized, modular AI data center units that can be rapidly deployed and scaled, utilizing Turkey's industrial capacity. Focus on energy efficiency suitable for local conditions.",
-        "mvp": "Prototype of a compact, air-cooled modular unit for AI inference, ready for local assembly.",
-        "target": "AI startups, mid-sized enterprises, government entities requiring localized AI infrastructure.",
-        "revenue": "Unit sales of modular data centers, maintenance contracts, consulting for deployment.",
-        "risks": "High initial R&D and manufacturing capital, global competition from established players.",
-        "why_now": "Global demand for AI infrastructure is surging, and Turkey's manufacturing prowess offers a cost-effective production base."
-      },
-      {
-        "name": "İnşaat AI Modelleri",
-        "emoji": "🏗️",
-        "oneLiner": "AI world models to optimize construction & manufacturing.",
-        "sector": "AI, Construction Tech, Industry 4.0",
-        "score": 85,
-        "inspired_by": "Dream",
-        "real_example": "Ex-Palantir execs launch Dream with $17M from a16z to build AI world models for construction.",
-        "tr_status": "Turkey has a significant construction sector and manufacturing base ripe for efficiency improvements.",
-        "tr_idea": "Develop AI world models specifically trained on Turkish construction projects and manufacturing supply chains to predict outcomes, optimize resource allocation, and minimize waste. Integrate with existing ERP systems.",
-        "mvp": "AI model predicting material demand and optimal delivery schedules for a mid-sized construction project.",
-        "target": "Large construction companies, industrial manufacturers, project management firms.",
-        "revenue": "SaaS subscription for AI model access and optimization services, custom implementation fees.",
-        "risks": "Data integration complexity, high computational requirements, adoption resistance in traditional industries.",
-        "why_now": "Economic pressures mean industries seek efficiency, and Turkey's sectors can benefit from predictive AI for cost savings."
-      },
-      {
-        "name": "E-Ticaret Güvenlik Kalkanı",
-        "emoji": "🛡️",
-        "oneLiner": "Privacy-first cloud security for Turkish e-commerce.",
-        "sector": "Cybersecurity, SaaS, E-commerce",
-        "score": 85,
-        "inspired_by": "Upwind",
-        "real_example": "Upwind raises $400M after walking away from Datadog acquisition offer.",
-        "tr_status": "Rapid e-commerce growth in Turkey, coupled with mobile-first adoption, increases the attack surface for data breaches.",
-        "tr_idea": "Offer a cloud security platform specifically designed for Turkish e-commerce businesses, focusing on data privacy compliance (KVKK), mobile app security, and real-time threat detection.",
-        "mvp": "Cloud security dashboard providing real-time vulnerability scanning and KVKK compliance checks for e-commerce platforms.",
-        "target": "E-commerce businesses (SMB to enterprise) operating in Turkey.",
-        "revenue": "Subscription-based SaaS, tiered by features, data volume, and number of monitored assets.",
-        "risks": "Rapidly evolving threat landscape, need for continuous R&D, building trust in a sensitive area.",
-        "why_now": "E-commerce growing 30%/yr means more data, more risk, and a critical need for localized security solutions."
-      }
-    ]
-  },
-  {
     "date": "02 November 2026",
     "opportunities": [
       {
@@ -2546,6 +2461,91 @@
         "revenue": "Pay-per-minute audio transcription API pricing",
         "risks": "Direct competition from global tech giants offering Turkish language packs.",
         "why_now": "Recent breakthroughs in speech models like MAI Transcribe 2.5 make high-accuracy hyper-local transcription viable."
+      }
+    ]
+  },
+  {
+    "date": "09 December 2026",
+    "opportunities": [
+      {
+        "name": "Kimi-Powered CyberSec Auditor",
+        "emoji": "🛡️",
+        "oneLiner": "Affordable AI security auditing for Turkish SMEs using open-weight models.",
+        "sector": "Cybersecurity",
+        "score": 92,
+        "inspired_by": "Kimi K3.1 Pro",
+        "real_example": "The Next Web - Chinese open-weight AI Kimi K3.1 Pro matches Claude Mythos 5 at hacking",
+        "tr_status": "Turkish SMEs face rising cyber threats but cannot afford expensive enterprise penetration testing firms.",
+        "tr_idea": "Deploy self-hosted Kimi K3.1 Pro instances to run automated vulnerability scans for Turkish e-commerce platforms. Charge low subscription fees compliant with local data residency laws.",
+        "mvp": "CLI tool connecting local repositories to an open-weight hacking model for basic vulnerability reports.",
+        "target": "Turkish e-commerce and fintech SMEs",
+        "revenue": "Monthly SaaS subscription based on scan frequency",
+        "risks": "Open-weight models might be misused or hallucinate false positives, requiring careful oversight.",
+        "why_now": "Open-weight hacking models like Kimi K3.1 Pro now match elite proprietary alternatives without massive API costs."
+      },
+      {
+        "name": "Gemini Mini Workflows for Turkish Retail",
+        "emoji": "⚙️",
+        "oneLiner": "Automating recurring operations for Turkey's booming mobile-first e-commerce sellers.",
+        "sector": "Enterprise Automation",
+        "score": 89,
+        "inspired_by": "Google Gemini",
+        "real_example": "The Next Web - Google adds minis to its Gemini agent to take on recurring work tasks",
+        "tr_status": "Turkish e-commerce is growing at 30% annually, straining manual customer support and inventory teams.",
+        "tr_idea": "Build localized 'minis' that integrate with Trendyol and Hepsiburada to automate invoice reconciliation and returns. Market the tool aggressively as a high-inflation cost-saving measure.",
+        "mvp": "Chrome extension handling routine marketplace order updates and customer chat triage.",
+        "target": "Mid-sized Turkish online merchants",
+        "revenue": "Per-task or flat monthly software-as-a-service tier",
+        "risks": "Marketplace API policy changes or sudden platform lockouts.",
+        "why_now": "Google's introduction of minis validates agentic workflows for mundane operational labor."
+      },
+      {
+        "name": "Anthropic-Grade Enterprise Vault for TR Holding",
+        "emoji": "🔒",
+        "oneLiner": "Zero-leakage file segregation tool for Turkish conglomerates handling mixed cloud ecosystems.",
+        "sector": "Data Privacy",
+        "score": 87,
+        "inspired_by": "Anthropic",
+        "real_example": "The Next Web - Anthropic lets firms keep Microsoft-labelled files away from Claude",
+        "tr_status": "Large Turkish holding companies use diverse cloud stacks and fear proprietary data leaks to AI tools.",
+        "tr_idea": "Develop a proxy middleware that filters file metadata, keeping Microsoft-labeled corporate assets away from external LLMs. Sell to local banks and industrial conglomerates.",
+        "mvp": "Gateway proxy intercepting API calls and stripping sensitive document labels.",
+        "target": "Turkish holding companies and banks",
+        "revenue": "Enterprise annual licensing fee per seat",
+        "risks": "Enterprise sales cycles in Turkey are notoriously long and bureaucratic.",
+        "why_now": "Global giants are prioritizing data segregation controls, creating immediate demand in regulated emerging markets."
+      },
+      {
+        "name": "Neural Weight Analytics for Turkish Manuf.",
+        "emoji": "🏭",
+        "oneLiner": "Direct neural weight foundation modeling for predictive industrial maintenance.",
+        "sector": "Industrial AI",
+        "score": 85,
+        "inspired_by": "Theta Foundation Model",
+        "real_example": "Hacker News - Theta – A foundation model trained on neural network weights directly",
+        "tr_status": "Turkey has a strong manufacturing base eager to adopt Industry 4.0 cost-cutting technologies.",
+        "tr_idea": "Adapt foundation models trained directly on neural network weights to predict factory machine failures from IoT sensor streams. Pitch it to automotive and textile plants in Bursa and Izmir.",
+        "mvp": "Dashboard ingesting vibration sensor data to forecast equipment breakdown using weight-space analytics.",
+        "target": "Turkish automotive and textile manufacturers",
+        "revenue": "Pay-per-machine monthly monitoring fee",
+        "risks": "Complex integration with legacy industrial hardware protocols found in Turkish factories.",
+        "why_now": "Direct neural weight training breakthroughs allow models to understand complex systems faster than before."
+      },
+      {
+        "name": "Local Ad-Free Solitaire & Casual Hub",
+        "emoji": "🃏",
+        "oneLiner": "Ad-free casual gaming subscription tailored for mobile-first Turkish consumers.",
+        "sector": "Gaming / Consumer",
+        "score": 81,
+        "inspired_by": "Windows 11 Solitaire",
+        "real_example": "Hacker News - Solitaire shows ads on Windows 11, charges $19.99 a year to remove them",
+        "tr_status": "Turkey's 85M population is intensely mobile-first with high daily engagement in casual games.",
+        "tr_idea": "Launch a bundled subscription app offering classic arcade and card games completely ad-free for a low local fiat price. Position it as an affordable distraction from high-stress inflation environments.",
+        "mvp": "Mobile app featuring Solitaire, Backgammon, and Okey with a localized cheap subscription tier.",
+        "target": "Mass market mobile gamers in Turkey",
+        "revenue": "Low-cost local monthly in-app subscription",
+        "risks": "High user acquisition costs in the crowded casual mobile gaming market.",
+        "why_now": "Global software monetization fatigue makes consumers open to clean, ad-free alternative gaming bundles."
       }
     ]
   }
