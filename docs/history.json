@@ -1,90 +1,5 @@
 [
   {
-    "date": "02 November 2026",
-    "opportunities": [
-      {
-        "name": "EdgeAI Compute Turkey",
-        "emoji": "⚙️",
-        "oneLiner": "Modular, localized AI compute infrastructure for Turkish businesses.",
-        "sector": "AI Infrastructure",
-        "score": 85,
-        "inspired_by": "Nscale",
-        "real_example": "Nscale - Nvidia weighs playing the cosigner for AI data center",
-        "tr_status": "Turkey has strong manufacturing but relies heavily on global cloud for advanced AI compute, lacking localized options.",
-        "tr_idea": "Design and manufacture compact, modular AI compute units leveraging Turkey's industrial base. Offer these as a service or direct purchase for localized AI inference/training.",
-        "mvp": "A pilot program offering 5-10 modular compute units to local tech companies for specific AI workloads.",
-        "target": "Mid-sized tech companies, e-commerce firms, manufacturers needing local, low-latency AI processing.",
-        "revenue": "Subscription-based (Compute-as-a-Service), direct sales of modular units, maintenance contracts.",
-        "risks": "High initial capital investment and competition from global cloud providers is significant.",
-        "why_now": "Growing demand for AI, desire for data sovereignty, and high inflation driving cost-effective localized solutions make this timely."
-      },
-      {
-        "name": "ConstrAI",
-        "emoji": "🏗️",
-        "oneLiner": "AI for optimizing Turkish construction project planning and resource management.",
-        "sector": "Construction Tech, AI/SaaS",
-        "score": 85,
-        "inspired_by": "Dream",
-        "real_example": "Dream - Ex-Palantir execs launch with $17M from a16z to build AI world models for construction",
-        "tr_status": "Turkey's construction sector is massive but often faces inefficiencies, material waste, and cost overruns.",
-        "tr_idea": "Develop an AI platform that analyzes project data, optimizes material procurement, workforce scheduling, and risk assessment for Turkish construction firms. Aims to reduce delays and overspending in a high-inflation environment.",
-        "mvp": "A SaaS platform for project managers to upload blueprints and resource lists, receiving AI-generated optimal schedules and cost-saving material recommendations.",
-        "target": "Mid to large-scale construction companies in Turkey.",
-        "revenue": "Subscription-based SaaS, tiered pricing based on project size/features.",
-        "risks": "Resistance to new technology in a traditional industry and data integration challenges are major concerns.",
-        "why_now": "High inflation necessitates extreme cost-efficiency, and digital transformation is accelerating within traditional industries."
-      },
-      {
-        "name": "MahalleBot (Neighborhood Bot)",
-        "emoji": "📱",
-        "oneLiner": "AI-driven super app for local services and personalized experiences.",
-        "sector": "Mobile, E-commerce, Local Services, AI",
-        "score": 85,
-        "inspired_by": "Zest",
-        "real_example": "Zest - New AI agent finds restaurants and books reservations over text",
-        "tr_status": "Turkey has a mobile-first population with rapidly growing e-commerce and a rich, fragmented local service landscape.",
-        "tr_idea": "Create an AI assistant embedded in a super app, starting with personalized restaurant/event recommendations and bookings, then expanding to other local needs like shopping, delivery, and professional services. Leverage AI for hyper-personalized recommendations and efficient service delivery.",
-        "mvp": "An AI chatbot interface allowing users to discover and book restaurants/cafes, and find local events via text or voice commands.",
-        "target": "Urban mobile users, Gen Z and Millennials seeking convenience and personalized local experiences.",
-        "revenue": "Commission on bookings, premium subscriptions for advanced features, advertising for local businesses.",
-        "risks": "High competition from existing delivery/e-commerce apps and significant user acquisition challenges are present.",
-        "why_now": "Mobile-first behavior, e-commerce growth, and demand for hyper-personalized, consolidated experiences are strong trends."
-      },
-      {
-        "name": "HukukAI (LawAI)",
-        "emoji": "⚖️",
-        "oneLiner": "Affordable AI legal assistant for Turkish small and medium businesses.",
-        "sector": "Legal Tech, SaaS, AI",
-        "score": 85,
-        "inspired_by": "Crosby",
-        "real_example": "AI law firm Crosby - bids on disintegrating, famed firm Weil Gotshal",
-        "tr_status": "SMEs in Turkey face significant legal costs, and access to affordable legal counsel can be limited due to inflation.",
-        "tr_idea": "Develop an AI-powered platform to assist Turkish SMEs with basic legal tasks like contract review, compliance checks, and legal document generation. This will reduce costs and increase efficiency for businesses navigating local regulations.",
-        "mvp": "A web-based tool allowing users to upload common business contracts (e.g., employment, sales) for AI-driven review, flagging potential risks or missing clauses according to Turkish law.",
-        "target": "Small and Medium Enterprises (SMEs) across various sectors in Turkey.",
-        "revenue": "Subscription-based SaaS, tiered pricing based on document volume and features.",
-        "risks": "Regulatory hurdles, data security concerns, and skepticism from traditional legal professionals pose risks.",
-        "why_now": "High inflation drives demand for cost-saving SaaS, and AI can democratize access to essential legal services."
-      },
-      {
-        "name": "EkoTex AI",
-        "emoji": "🌱",
-        "oneLiner": "AI platform for discovering sustainable textiles and optimizing manufacturing.",
-        "sector": "Textile Tech, AI/SaaS, Sustainability",
-        "score": 85,
-        "inspired_by": "renoa",
-        "real_example": "renoa - the first new fiber in 25 years",
-        "tr_status": "Turkey has a strong textile manufacturing base but faces increasing global pressure for sustainability and material innovation.",
-        "tr_idea": "An AI platform that analyzes material properties, simulates new fiber compositions, and optimizes textile manufacturing processes for sustainability and cost-efficiency. This targets new material development and waste reduction in Turkish textile production.",
-        "mvp": "A software tool for textile R&D teams to input desired material properties (e.g., strength, biodegradability) and receive AI-generated candidate material compositions or process adjustments.",
-        "target": "Large textile manufacturers, fashion brands, and material science R&D departments in Turkey.",
-        "revenue": "Enterprise SaaS subscriptions, consulting services for custom material development, licensing of new material IPs.",
-        "risks": "High R&D costs, intellectual property protection challenges, and slow adoption in a traditional industry are present.",
-        "why_now": "Global demand for sustainable products, Turkey's strong manufacturing base, and the potential for AI to accelerate R&D make this ideal."
-      }
-    ]
-  },
-  {
     "date": "03 November 2026",
     "opportunities": [
       {
@@ -2546,6 +2461,91 @@
         "revenue": "Low-cost local monthly in-app subscription",
         "risks": "High user acquisition costs in the crowded casual mobile gaming market.",
         "why_now": "Global software monetization fatigue makes consumers open to clean, ad-free alternative gaming bundles."
+      }
+    ]
+  },
+  {
+    "date": "10 December 2026",
+    "opportunities": [
+      {
+        "name": "Mimic TR Robotics",
+        "emoji": "🦾",
+        "oneLiner": "Factory robotics software for Turkish automotive and textile plants.",
+        "sector": "Industrial Automation",
+        "score": 92,
+        "inspired_by": "Black Forest Labs",
+        "real_example": "Black Forest Labs - Mimic deal",
+        "tr_status": "Turkey has a massive manufacturing base facing rising labor costs and a shortage of skilled floor workers.",
+        "tr_idea": "Adapt foundation model robotics for Turkish automotive tier-1 suppliers and textile assembly lines. Partner with local system integrators to deploy vision-based automation quickly.",
+        "mvp": "Computer vision software module that guides existing robotic arms in sorting varied textile batches.",
+        "target": "Turkish automotive sub-suppliers and textile exporters",
+        "revenue": "SaaS subscription combined with hardware integration fees",
+        "risks": "High initial CapEx resistance from traditional Turkish factory owners.",
+        "why_now": "Global foundation model makers are pushing into physical automation hardware partnerships."
+      },
+      {
+        "name": "LavenderTR Sales AI",
+        "emoji": "✉️",
+        "oneLiner": "AI-powered sales email copilot tailored for Turkish B2B exports.",
+        "sector": "SalesTech",
+        "score": 88,
+        "inspired_by": "ZoomInfo",
+        "real_example": "ZoomInfo - Lavender acquisition",
+        "tr_status": "Turkish manufacturing exporters are aggressively seeking global buyers but struggle with high-converting professional English outreach.",
+        "tr_idea": "Build a localized email coaching and generation agent integrated with local CRM tools to optimize export outreach. Train the model on successful Turkish export communication patterns.",
+        "mvp": "Chrome extension that scores and rewrites B2B export emails for maximum open rates.",
+        "target": "Turkish export-heavy SMEs and manufacturers",
+        "revenue": "Per-seat monthly SaaS subscription in USD",
+        "risks": "Intense competition from global sales AI tools entering emerging markets.",
+        "why_now": "ZoomInfo's recent acquisition proves enterprise buyers value specialized AI writing agents for sales."
+      },
+      {
+        "name": "Cekura TR Voice",
+        "emoji": "🗣️",
+        "oneLiner": "Emotional intelligence benchmarking for Turkish customer service voice bots.",
+        "sector": "AI Evaluation",
+        "score": 85,
+        "inspired_by": "Cekura",
+        "real_example": "Cekura - Show HN voice AI EQ benchmarking",
+        "tr_status": "Turkish call centers handle massive volumes for banking and e-commerce, but current voice bots sound robotic and frustrate customers.",
+        "tr_idea": "Create an evaluation platform that tests Turkish voice AI agents for empathy, tone, and emotional intelligence in local dialects. Sell compliance and quality reports to large enterprises.",
+        "mvp": "Automated testing suite that simulates angry Turkish customers to score voice bot empathy.",
+        "target": "Turkish banks, e-commerce giants, and telecom operators",
+        "revenue": "B2B testing license and continuous monitoring subscription",
+        "risks": "Large enterprise customers may build internal testing scripts rather than pay for third-party tools.",
+        "why_now": "Voice AI emotional benchmarking tools are just emerging globally on Hacker News."
+      },
+      {
+        "name": "SageData TR Agent",
+        "emoji": "🔍",
+        "oneLiner": "Internal enterprise search connecting local ERPs with cloud AI agents.",
+        "sector": "Enterprise AI",
+        "score": 86,
+        "inspired_by": "AWS",
+        "real_example": "AWS - SageMaker model search update",
+        "tr_status": "Turkish enterprises use a mix of local ERP systems (like Logo, Netsis) and global cloud tools, creating fragmented internal data silos.",
+        "tr_idea": "Develop a secure connector middleware that lets AI agents search across legacy Turkish ERP databases and modern cloud repositories simultaneously. Focus heavily on data sovereignty compliance.",
+        "mvp": "Unified search API connecting Logo ERP data with custom LLM agents.",
+        "target": "Medium to large Turkish holding companies and retail chains",
+        "revenue": "Tiered enterprise SaaS based on query volume and data volume",
+        "risks": "Security concerns regarding feeding corporate financial data into third-party AI models.",
+        "why_now": "Cloud providers are natively enabling multi-source enterprise data searches for AI agents."
+      },
+      {
+        "name": "GuardPass TR",
+        "emoji": "🛡️",
+        "oneLiner": "Data privacy and passport masking compliance for Turkish travel tech.",
+        "sector": "Cybersecurity",
+        "score": 84,
+        "inspired_by": "The Next Web",
+        "real_example": "The Next Web - Changi Airport hack",
+        "tr_status": "Turkey's tourism sector handles millions of foreign passport datas annually, facing strict KVKK (GDPR equivalent) enforcement and breach risks.",
+        "tr_idea": "Build an automated PII redaction and secure vault infrastructure specifically for Turkish hotels, travel agencies, and airports to prevent passenger data leaks.",
+        "mvp": "API gateway that automatically masks and tokenizes passport data upon check-in scan.",
+        "target": "Turkish tourism agencies, hotels, and aviation services",
+        "revenue": "Usage-based pricing per processed traveler profile",
+        "risks": "Low willingness to pay for cybersecurity until a major public breach occurs.",
+        "why_now": "High-profile airport data breaches highlight the catastrophic cost of legacy data handling."
       }
     ]
   }
