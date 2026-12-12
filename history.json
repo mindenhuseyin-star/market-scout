@@ -1,90 +1,5 @@
 [
   {
-    "date": "04 November 2026",
-    "opportunities": [
-      {
-        "name": "CepDiziler",
-        "emoji": "🎬",
-        "oneLiner": "Mobile-first microdrama platform for Turkish audiences.",
-        "sector": "Entertainment & Media Tech",
-        "score": 92,
-        "inspired_by": "EloElo",
-        "real_example": "India’s EloElo nabs $80M from NBCUniversal to bet on the country’s rising microdrama market",
-        "tr_status": "Turkey has a highly mobile-first population with a strong appetite for local dramas and short-form video content.",
-        "tr_idea": "Create a platform for user-generated and professionally curated short-form serialized dramas (microdramas) tailored for mobile viewing. Focus on Turkish narratives and local talent.",
-        "mvp": "A mobile app featuring 5-10 short-form drama series (3-5 minute episodes) from emerging Turkish creators, with basic user profiles and social sharing.",
-        "target": "Young to middle-aged Turkish mobile users (18-45) who enjoy drama and consume content on the go.",
-        "revenue": "Subscription tiers (freemium with ads, premium ad-free), content licensing for original productions, in-app purchases for fan engagement.",
-        "risks": "Content moderation challenges, fierce competition from global short-form video platforms, and difficulty in attracting top-tier local talent.",
-        "why_now": "High mobile penetration and significant demand for localized entertainment make this a prime time for a dedicated microdrama platform."
-      },
-      {
-        "name": "Üretim Zeka",
-        "emoji": "⚙️",
-        "oneLiner": "AI agents for manufacturing process optimization in Turkey.",
-        "sector": "Industrial AI / SaaS",
-        "score": 90,
-        "inspired_by": "Trajectory / Garry Tan's AI spend",
-        "real_example": "Trajectory raises $45M to make AI model training accessible to nontechnical experts / Y Combinator’s Garry Tan spends up to $200K a year on tokens",
-        "tr_status": "Turkey has a strong manufacturing base, but high inflation necessitates significant cost-saving and efficiency improvements.",
-        "tr_idea": "Develop AI agents tailored for Turkish factories to optimize production lines, predict maintenance, and reduce waste. Focus on an accessible interface for non-technical operations managers.",
-        "mvp": "A SaaS platform offering an AI agent that monitors specific machine parameters, predicts potential failures, and suggests maintenance schedules for one type of common industrial machinery.",
-        "target": "Small to medium-sized manufacturing businesses in sectors like textiles, automotive parts, and machinery in Turkey.",
-        "revenue": "Subscription-based SaaS with tiers based on monitored assets or features, potential for consulting/integration services.",
-        "risks": "Data integration complexities with legacy factory systems, skepticism from traditional industries, and the need for high accuracy in predictions.",
-        "why_now": "Economic pressures from inflation drive manufacturers to seek innovative cost-saving and efficiency solutions, making AI optimization highly attractive."
-      },
-      {
-        "name": "Kalkan Siber",
-        "emoji": "🛡️",
-        "oneLiner": "AI-powered cybersecurity for Turkish SMEs.",
-        "sector": "Cybersecurity SaaS",
-        "score": 88,
-        "inspired_by": "CrowdStrike / Ballistic Ventures",
-        "real_example": "CrowdStrike to shell out nearly $500M for 2 AI security startups / Ted Schlein’s Ballistic Ventures seeks $490M amid AI-driven cybersecurity boom",
-        "tr_status": "Turkish SMEs are increasingly digital but often lack the budget and expertise for robust cybersecurity, leaving them vulnerable.",
-        "tr_idea": "Offer an affordable, AI-powered cybersecurity SaaS solution specifically designed for Turkish SMEs. Provide automated threat detection, endpoint protection, and compliance guidance.",
-        "mvp": "A cloud-based platform with an AI engine for endpoint detection and response (EDR) focused on identifying common malware and phishing attacks, with a simple Turkish-language dashboard.",
-        "target": "Small and medium-sized enterprises (10-250 employees) across various sectors in Turkey, particularly those engaging in e-commerce.",
-        "revenue": "Tiered subscription model based on the number of endpoints or features, value-added services like incident response training.",
-        "risks": "Rapid evolution of cyber threats, need for continuous R&D, building trust with a risk-averse SME market, and regulatory compliance changes.",
-        "why_now": "The digital transformation of Turkish businesses and increasing cyber threats create a pressing need for accessible and effective SME security solutions."
-      },
-      {
-        "name": "Mahalle AI",
-        "emoji": "📍",
-        "oneLiner": "AI concierge for local services via chat.",
-        "sector": "Local Services AI",
-        "score": 89,
-        "inspired_by": "Zest",
-        "real_example": "Zest’s new AI agent finds restaurants and books reservations over text",
-        "tr_status": "Turkey is highly mobile-first, and messaging apps are prevalent, but local service discovery and booking can still be fragmented.",
-        "tr_idea": "Develop an AI-powered conversational agent accessible via popular messaging apps (e.g., WhatsApp) that understands Turkish nuances to help users find local businesses, book appointments, and compare services.",
-        "mvp": "A WhatsApp bot that can find and recommend restaurants based on user criteria (cuisine, location, price), and facilitate direct booking or reservation requests with partner restaurants.",
-        "target": "Urban Turkish mobile users (18-55) seeking convenience for local dining, beauty, or repair services.",
-        "revenue": "Commission on bookings/reservations made through the agent, premium listings for businesses, data insights for local businesses.",
-        "risks": "Ensuring accurate and up-to-date local business data, achieving high natural language understanding in Turkish, and competition from existing local search platforms.",
-        "why_now": "High mobile usage, prevalence of chat apps, and increasing demand for instant, personalized local service experiences create a fertile ground for an AI concierge."
-      },
-      {
-        "name": "Akademi AI",
-        "emoji": "🧠",
-        "oneLiner": "Platform to democratize AI model training for Turkish businesses.",
-        "sector": "AI Development Tools / SaaS",
-        "score": 91,
-        "inspired_by": "Trajectory",
-        "real_example": "Trajectory raises $45M to make AI model training accessible to nontechnical experts",
-        "tr_status": "While AI adoption is growing, many Turkish businesses lack specialized AI talent or resources to train custom models, hindering innovation.",
-        "tr_idea": "Provide an accessible, no-code/low-code platform for Turkish businesses and individuals to easily train, deploy, and manage AI models for specific tasks. Offer localized datasets and tutorials.",
-        "mvp": "A web-based platform allowing users to upload structured data (e.g., sales figures, customer reviews) and train classification or regression models with pre-built templates, exporting predictions via API.",
-        "target": "SMEs, startups, and academic researchers in Turkey who want to leverage AI but lack deep technical expertise in machine learning.",
-        "revenue": "Subscription tiers based on compute usage, number of models, or advanced features; premium support and consulting for complex projects.",
-        "risks": "High infrastructure costs for compute, competition from global platforms (e.g., Google Cloud AI Platform), ensuring data privacy and security for diverse clients.",
-        "why_now": "The increasing demand for AI solutions combined with a talent gap makes tools that democratize AI creation highly valuable for accelerating local innovation."
-      }
-    ]
-  },
-  {
     "date": "05 November 2026",
     "opportunities": [
       {
@@ -2546,6 +2461,91 @@
         "revenue": "Upfront audit fees followed by annual network health monitoring subscriptions",
         "risks": "Shortage of specialized OT cybersecurity engineers in the local talent pool",
         "why_now": "Export standards (like EU digital passport rules) require Turkish manufacturers to harden their digital infrastructure immediately."
+      }
+    ]
+  },
+  {
+    "date": "12 December 2026",
+    "opportunities": [
+      {
+        "name": "ApexxShield TR",
+        "emoji": "🛡️",
+        "oneLiner": "Data breach monitoring and passenger data protection for Turkish tourism.",
+        "sector": "Cybersecurity",
+        "score": 92,
+        "inspired_by": "Apexx",
+        "real_example": "Apexx breach exposes 575,000 Ryanair and Jet2 passengers",
+        "tr_status": "Turkey's massive tourism sector handles millions of international flight and hotel bookings annually.",
+        "tr_idea": "Build a specialized compliance and data leakage monitor for Turkish airlines, travel agencies, and OTAs. Ensure KVKK compliance while preventing third-party vendor breaches.",
+        "mvp": "API gateway scanner that flags insecure passenger data endpoints and third-party leaks.",
+        "target": "Turkish airlines, travel agencies, and hospitality chains",
+        "revenue": "SaaS monthly subscription based on passenger data volume monitored",
+        "risks": "High stakes if a breach is missed; requires rapid incident response capabilities.",
+        "why_now": "Recent high-profile European airline breaches make data security a top boardroom priority in travel."
+      },
+      {
+        "name": "KobiSave AI",
+        "emoji": "📉",
+        "oneLiner": "Cost-saving SaaS optimizer tailored for high-inflation Turkish SMEs.",
+        "sector": "Fintech & SaaS",
+        "score": 90,
+        "inspired_by": "OpenAI",
+        "real_example": "OpenAI missed its enterprise sales target by 42%",
+        "tr_status": "High inflation forces Turkish SMEs to ruthlessly cut software and operational overhead.",
+        "tr_idea": "Offer an AI-driven spend optimization platform that audits cloud bills, SaaS subscriptions, and inventory waste. Help Turkish SMBs trim unnecessary expenses automatically.",
+        "mvp": "Dashboard connecting to bank feeds and software invoices to highlight dead spending.",
+        "target": "Turkish SMEs and manufacturing firms",
+        "revenue": "Percentage of verified cost savings achieved or flat monthly fee",
+        "risks": "SMEs may be hesitant to adopt new paid tools during severe cash crunches.",
+        "why_now": "Enterprise sales targets are slipping globally, proving companies are tightening budgets and seeking ROI."
+      },
+      {
+        "name": "AscendTR Infrastructure",
+        "emoji": "🤖",
+        "oneLiner": "Alternative local AI hardware solutions for Turkish enterprise data centers.",
+        "sector": "AI Infrastructure",
+        "score": 88,
+        "inspired_by": "Huawei",
+        "real_example": "Huawei says it shipped more than 1 million Ascend AI products in 2026",
+        "tr_status": "Turkish enterprises want sovereign AI capabilities without relying solely on US cloud giants.",
+        "tr_idea": "Import and integrate alternative high-performance AI chips and appliances for Turkish enterprises. Provide local on-premise LLM hosting to bypass western export limits and latency.",
+        "mvp": "Consulting and deployment package for localized open-source LLMs on alternative hardware.",
+        "target": "Turkish banks, telecom operators, and large holdings",
+        "revenue": "Hardware margin, implementation fees, and recurring maintenance contracts",
+        "risks": "Supply chain dependencies and software ecosystem lock-in differences.",
+        "why_now": "Global diversification of AI chip shipments to over 1 million units proves multi-vendor hardware is viable."
+      },
+      {
+        "name": "BlockID Turkey",
+        "emoji": "🔗",
+        "oneLiner": "Decentralized identity verification for secure e-commerce and records.",
+        "sector": "Web3 & Identity",
+        "score": 86,
+        "inspired_by": "European startups",
+        "real_example": "European startups test blockchain for identity and records",
+        "tr_status": "Turkey's booming e-commerce sector faces rising identity fraud and verification overhead.",
+        "tr_idea": "Implement blockchain-based self-sovereign identity solutions for e-commerce platforms and fintechs. Reduce KYC friction and prevent synthetic identity fraud.",
+        "mvp": "SDK for Turkish e-commerce sites enabling secure, verifiable credential logins.",
+        "target": "Turkish e-commerce platforms, fintechs, and digital marketplaces",
+        "revenue": "Per-verification transaction fee model",
+        "risks": "Regulatory ambiguity regarding blockchain data storage under KVKK.",
+        "why_now": "European pioneers are successfully testing blockchain identity, setting a proven compliance benchmark."
+      },
+      {
+        "name": "TableTop Anatolia",
+        "emoji": "🎲",
+        "oneLiner": "Atmospheric projection mapping for board game cafes and hobbyists.",
+        "sector": "Gaming & Entertainment",
+        "score": 83,
+        "inspired_by": "TableTop-Beamer",
+        "real_example": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
+        "tr_status": "Growing urban middle class in Turkey drives demand for immersive experiential cafes and entertainment.",
+        "tr_idea": "Create an easy-to-use projection mapping software kit for board game cafes and gaming lounges. Enhance tabletop RPGs and board games with dynamic visual effects.",
+        "mvp": "Desktop app with pre-built animated maps and projection calibration tools.",
+        "target": "Board game cafes, entertainment venues, and tabletop hobbyists in Istanbul and Ankara",
+        "revenue": "B2B software license for venues plus marketplace commissions for digital game assets",
+        "risks": "Niche market size limited by the density of specialized hobbyist cafes.",
+        "why_now": "Open-source projection mapping tools are reaching consumer maturity, lowering hardware costs."
       }
     ]
   }
