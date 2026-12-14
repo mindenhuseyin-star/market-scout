@@ -1,90 +1,5 @@
 [
   {
-    "date": "05 November 2026",
-    "opportunities": [
-      {
-        "name": "Akıllı Üretim Optimizasyon",
-        "emoji": "⚙️",
-        "oneLiner": "AI for Turkish factories to cut costs, boost efficiency.",
-        "sector": "Manufacturing, Industrial AI",
-        "score": 90,
-        "inspired_by": "YC startup is putting $1M behind five unsolved materials science problems for AI",
-        "real_example": "Fal - doubles its valuation to $16B as demand surges (AI inference)",
-        "tr_status": "Turkey has a strong manufacturing base ripe for efficiency gains through technology.",
-        "tr_idea": "Develop an AI SaaS platform offering predictive maintenance and quality control for Turkish factories. Focus on reducing waste and downtime for significant cost savings.",
-        "mvp": "IoT sensor integration + basic anomaly detection for a specific machine type with a dashboard for alerts.",
-        "target": "Mid-sized Turkish manufacturing firms (e.g., textile, automotive parts, food processing).",
-        "revenue": "Subscription-based SaaS, tiered by machine count or data volume.",
-        "risks": "High initial implementation costs, data privacy concerns, integration complexity with legacy systems.",
-        "why_now": "High inflation makes cost-saving technologies extremely attractive for local manufacturers in Turkey."
-      },
-      {
-        "name": "Kolay Yapay Zeka (Easy AI)",
-        "emoji": "🤖",
-        "oneLiner": "No-code AI platform empowering Turkish SMEs to innovate.",
-        "sector": "AI Tools, SaaS, SME Solutions",
-        "score": 88,
-        "inspired_by": "Trajectory raises $45M to make AI model training accessible to nontechnical experts",
-        "real_example": "Trajectory - raises $45M to make AI model training accessible to nontechnical experts",
-        "tr_status": "Turkish SMEs are digitalizing rapidly but often lack the deep AI expertise and resources to build custom models.",
-        "tr_idea": "Create a user-friendly, no-code AI platform tailored for Turkish SMEs to build custom models. Focus on applications like e-commerce customer support, inventory prediction, or personalized marketing.",
-        "mvp": "Drag-and-drop interface for building a simple chatbot or product recommendation engine specific to Turkish businesses.",
-        "target": "Small to medium-sized e-commerce businesses, local service providers, and startups in Turkey.",
-        "revenue": "Freemium model, with tiered subscription for advanced features, higher usage, or dedicated support.",
-        "risks": "Ensuring model accuracy with diverse SME data, data privacy for businesses, and user adoption by non-technical audiences.",
-        "why_now": "The growing e-commerce sector demands smarter tools, and cost-saving, accessible AI is highly desired by SMEs."
-      },
-      {
-        "name": "Kurumsal Açık AI (Enterprise Open AI)",
-        "emoji": "🤝",
-        "oneLiner": "Managed open-source AI solutions for Turkish enterprises.",
-        "sector": "AI Services, IT Consultancy",
-        "score": 85,
-        "inspired_by": "Open source AI is booming. Hugging Face explains who profits.",
-        "real_example": "Hugging Face - explains who profits from open source AI",
-        "tr_status": "Turkish enterprises are exploring AI but are wary of vendor lock-in and high proprietary software costs.",
-        "tr_idea": "Offer specialized consultancy, customization, and managed services for open-source AI models for Turkish businesses. Provide robust enterprise-grade support and security frameworks for deployment.",
-        "mvp": "Focus on deploying and customizing an existing open-source LLM for internal knowledge management or customer service for a pilot enterprise client.",
-        "target": "Large Turkish corporations, banks, telecommunication companies, and public sector organizations.",
-        "revenue": "Project-based consulting fees, recurring maintenance and support contracts for deployed solutions.",
-        "risks": "Talent scarcity for specialized open-source AI development, managing diverse client requirements, ensuring long-term model performance and updates.",
-        "why_now": "Open source AI is booming globally, offering a cost-effective and flexible entry point for Turkish firms facing inflationary pressures."
-      },
-      {
-        "name": "KOBİ Kalkan (SME Shield)",
-        "emoji": "🛡️",
-        "oneLiner": "Affordable, easy cybersecurity for Turkey's growing e-commerce.",
-        "sector": "Cybersecurity, SaaS",
-        "score": 87,
-        "inspired_by": "Hackers stole DreamHost customer files and inboxes during months-long attack",
-        "real_example": "DreamHost - hackers stole customer files and inboxes during months-long attack",
-        "tr_status": "Turkey's 30%/year e-commerce growth significantly increases the cyberattack surface for SMEs, who often lack robust protection.",
-        "tr_idea": "Provide an all-in-one, subscription-based cybersecurity suite tailored for Turkish SMEs, focusing on data breach prevention, secure payment gateways, and email security.",
-        "mvp": "Cloud-based endpoint protection, secure email gateway, and basic data backup solution with Turkish language support.",
-        "target": "Small and medium-sized enterprises (KOBİs) with an online presence, especially e-commerce stores.",
-        "revenue": "Monthly or annual subscription fees, tiered by the number of users, protected devices, or transaction volume.",
-        "risks": "Rapidly evolving threat landscape, building trust with non-technical users, and intense competition in the cybersecurity market.",
-        "why_now": "The rapid growth of e-commerce makes affordable and effective cybersecurity critical for protecting Turkish businesses and consumer data."
-      },
-      {
-        "name": "Özetle (Summarize It)",
-        "emoji": "📰",
-        "oneLiner": "AI-powered mobile app for personalized Turkish content recaps.",
-        "sector": "Mobile Apps, Content Aggregation, AI",
-        "score": 86,
-        "inspired_by": "I tried Apple’s Siri Recaps. They’re surprisingly useful",
-        "real_example": "Apple’s Siri Recaps - surprisingly useful, and a little unsettling",
-        "tr_status": "Turkey has a mobile-first population with high content consumption that often feels information overload.",
-        "tr_idea": "Develop a mobile-first AI app that provides personalized daily recaps of local news, e-commerce product reviews, social media trends, or forum discussions, all summarized in Turkish.",
-        "mvp": "Curated daily summaries of top Turkish news headlines and popular social media discussions from selected, verifiable sources.",
-        "target": "Mobile-savvy Turkish professionals, students, and general users seeking efficient, localized information consumption.",
-        "revenue": "Freemium model (basic summaries free, premium features like custom feeds or longer summaries paid), potential for hyper-local advertising.",
-        "risks": "Ensuring AI accuracy in summarization, addressing potential data privacy concerns, and achieving sustained user engagement and retention.",
-        "why_now": "A mobile-first population needs efficient content consumption tools; growing e-commerce also generates much review data to summarize."
-      }
-    ]
-  },
-  {
     "date": "06 November 2026",
     "opportunities": [
       {
@@ -2546,6 +2461,92 @@
         "revenue": "B2B software license for venues plus marketplace commissions for digital game assets",
         "risks": "Niche market size limited by the density of specialized hobbyist cafes.",
         "why_now": "Open-source projection mapping tools are reaching consumer maturity, lowering hardware costs."
+      }
+    ]
+  },
+  {
+    "date": "14 December 2026",
+    "opportunities": [
+      {
+        "name": "Cost-Optimized AI Infrastructure Cloud",
+        "emoji": "☁️",
+        "oneLiner": "Affordable localized AI compute and CPU supply for Turkish enterprises.",
+        "sector": "Cloud & AI Infrastructure",
+        "score": 92,
+        "inspired_by": "Cloudflare",
+        "real_example": "Cloudflare - $8.6B CPU supply deal for AI",
+        "tr_status": "High inflation and foreign currency costs make major US cloud providers prohibitively expensive for Turkish SMBs.",
+        "tr_idea": "Build a localized, cost-effective infrastructure layer partnering with regional data centers. Offer predictable TRY-denominated pricing for AI and heavy compute workloads.",
+        "mvp": "CPU-based micro-instance rental platform with automated cost-saving orchestration for Turkish software houses.",
+        "target": "Turkish software agencies and mid-market e-commerce platforms",
+        "revenue": "Pay-as-you-go hourly CPU/GPU usage and monthly enterprise subscriptions",
+        "risks": "High initial capital expenditure for hardware and fierce competition from global hyper-scalers.",
+        "why_now": "Surging enterprise demand for AI combined with severe local currency devaluation creates urgency for local alternatives."
+      },
+      {
+        "name": "Inter-Agent Web Protocol Gateway",
+        "emoji": "🤖",
+        "oneLiner": "Enable Turkish e-commerce bots to negotiate and transact with global AI agents.",
+        "sector": "Artificial Intelligence",
+        "score": 88,
+        "inspired_by": "AgentJam (YC W25)",
+        "real_example": "AgentJam (YC W25) - Allow your agent to speak to any agent on the web",
+        "tr_status": "Turkey's massive 30% growing e-commerce sector is heavily fragmented across Trendyol, Hepsiburada, and independent sites.",
+        "tr_idea": "Create a standardized middleware protocol allowing Turkish merchant inventory bots to safely communicate, price-compare, and sell to incoming AI consumer agents.",
+        "mvp": "API wrapper and dashboard that exposes a local Shopify or Ticimax store catalog to external AI buyer agents.",
+        "tr_merchant_target": "Turkish e-commerce merchants and marketplace sellers",
+        "target": "Turkish e-commerce merchants and marketplace sellers",
+        "revenue": "Transaction commission percentage on AI-driven automated sales",
+        "risks": "Low initial adoption as global AI agent standards are still nascent.",
+        "why_now": "The shift from human browsing to autonomous agent commerce requires immediate merchant readiness in mobile-first markets."
+      },
+      {
+        "name": "Sovereign AI Compliance & Child Safety Guard",
+        "emoji": "🛡️",
+        "oneLiner": "Localized AI content moderation ensuring strict adherence to child safety regulations.",
+        "sector": "GovTech & Cybersecurity",
+        "score": 85,
+        "inspired_by": "UN scientific panel",
+        "real_example": "UN scientific panel - 10 ways AI puts children’s rights at risk",
+        "tr_status": "Turkey has an 85M population with high youth smartphone penetration and strict domestic digital content regulations.",
+        "tr_idea": "Develop a lightweight AI safety proxy SDK for local EdTech apps and kids' content platforms to filter harmful outputs and comply with rising global/local standards.",
+        "mvp": "API filter that scans text and image inputs/outputs for child safety risks in Turkish and English.",
+        "target": "Turkish EdTech startups, mobile game developers, and children's content apps",
+        "revenue": "Monthly SaaS subscription based on API call volume",
+        "risks": "Regulatory definitions of AI harm can shift rapidly in local jurisdictions.",
+        "why_now": "Global regulatory crackdowns make proactive compliance a critical trust factor for Turkish apps scaling internationally."
+      },
+      {
+        "name": "Open Post-Training & Fine-Tuning Studio",
+        "emoji": "⚙️",
+        "oneLiner": "Open-source post-training stack tailored for Turkish language models and enterprises.",
+        "sector": "Developer Tools",
+        "score": 84,
+        "inspired_by": "Grad",
+        "real_example": "Show HN: Grad - open-source post-training stack for developers",
+        "tr_status": "Turkish NLP requires specialized post-training due to rich agglutinative morphology, poorly served by vanilla US models.",
+        "tr_idea": "Offer an automated, open-source-based fine-tuning and alignment platform optimized for Turkish enterprise data security mandates.",
+        "mvp": "Self-hosted Docker container with a streamlined web GUI for fine-tuning open LLMs on Turkish corpuses.",
+        "target": "Enterprise IT departments and Turkish AI engineering teams",
+        "revenue": "Enterprise support licensing and managed hosting fees",
+        "risks": "Rapid open-source ecosystem changes can commoditize basic wrapper tools quickly.",
+        "why_now": "Turkish companies urgently need data sovereignty and locally fine-tuned models to avoid leaking sensitive data abroad."
+      },
+      {
+        "name": "AI-Powered Threat Simulation for Gov & Finance",
+        "emoji": "🔒",
+        "oneLiner": "Automated red-teaming platform defending Turkish critical infrastructure against AI hackers.",
+        "sector": "Cybersecurity",
+        "score": 90,
+        "inspired_by": "Reuters / NASA hack",
+        "real_example": "Reuters - AI-powered hackers hit NASA and dozens of US agencies",
+        "tr_status": "Turkish banks, fintechs, and government agencies face constant sophisticated cyber threats requiring automated defense.",
+        "tr_idea": "Deploy an autonomous AI red-teaming platform that continuously simulates AI-driven malware and social engineering attacks on Turkish enterprise networks.",
+        "mvp": "Automated vulnerability scanner focusing on AI integration endpoints in banking and e-commerce APIs.",
+        "target": "Turkish banks, holding companies, and critical infrastructure providers",
+        "revenue": "Annual security audit and continuous monitoring contracts (ARR)",
+        "risks": "High liability stakes if simulation tools inadvertently cause system downtimes.",
+        "why_now": "High-profile attacks on global agencies highlight the immediate danger of automated AI threat actors targeting emerging economies."
       }
     ]
   }
