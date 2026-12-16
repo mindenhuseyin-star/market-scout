@@ -1,90 +1,5 @@
 [
   {
-    "date": "06 November 2026",
-    "opportunities": [
-      {
-        "name": "CepteBütçe AI",
-        "emoji": "💰",
-        "oneLiner": "AI personal finance for Turkish users facing inflation.",
-        "sector": "Fintech, AI, SaaS",
-        "score": 92,
-        "inspired_by": "Claude",
-        "real_example": "Claude - new Personal Finance tool",
-        "tr_status": "High inflation makes intelligent budgeting and cost-saving tools extremely valuable but current solutions are basic.",
-        "tr_idea": "Develop a mobile-first AI agent that helps Turkish individuals track spending, identify saving opportunities, and manage budgets dynamically against inflation. It would offer personalized financial advice tailored to local economic conditions.",
-        "mvp": "Mobile app integrating with Turkish bank accounts (read-only), categorizing transactions, and providing weekly spending reports with basic AI-driven savings tips.",
-        "target": "Mobile-savvy Turkish individuals aged 25-55 seeking better financial control.",
-        "revenue": "Freemium model (basic features free, advanced insights and personalized advice via subscription).",
-        "risks": "Data security concerns, trust in AI advice, competition from traditional banks entering fintech.",
-        "why_now": "High inflation necessitates proactive personal finance management, and mobile-first users are ready for AI assistance."
-      },
-      {
-        "name": "Anadolu Robotik",
-        "emoji": "🤖",
-        "oneLiner": "RaaS platform for Turkish manufacturing & logistics efficiency.",
-        "sector": "Robotics, Manufacturing, Logistics, SaaS",
-        "score": 90,
-        "inspired_by": "Serve Robotics",
-        "real_example": "Serve Robotics - launches new business to become the AWS for robots",
-        "tr_status": "Turkey has a strong manufacturing base and growing e-commerce but labor costs are rising, increasing demand for automation.",
-        "tr_idea": "Establish a RaaS platform offering subscription-based access to various robots (e.g., warehouse AMRs, inspection drones, collaborative robots) for Turkish manufacturers and logistics companies. This lowers entry barriers by converting CAPEX to OPEX, critical in high inflation.",
-        "mvp": "Pilot program with 2-3 local factories, providing automated guided vehicles (AGVs) for internal logistics or quality inspection drones on a monthly lease.",
-        "target": "Small to medium-sized Turkish manufacturing and logistics businesses.",
-        "revenue": "Monthly or annual subscription fees based on robot type, usage, and service level agreements.",
-        "risks": "High initial hardware costs, maintenance complexities, finding skilled robotics engineers, market education.",
-        "why_now": "Rising operational costs and e-commerce growth drive demand for cost-efficient automation, and RaaS minimizes upfront investment."
-      },
-      {
-        "name": "Endüstriyel Kalkan AI",
-        "emoji": "🔒",
-        "oneLiner": "AI-driven cybersecurity for Turkish industrial IoT & OT.",
-        "sector": "Cybersecurity, AI, Industrial IoT",
-        "score": 88,
-        "inspired_by": "Palo Alto Networks",
-        "real_example": "Palo Alto Networks - in talks to buy AI agent security startup Clutch for $500M",
-        "tr_status": "Turkey's manufacturing sector relies heavily on industrial control systems and IoT, making it vulnerable to increasing cyber threats.",
-        "tr_idea": "Develop an AI-powered SaaS platform providing real-time threat detection, anomaly monitoring, and predictive maintenance for industrial IoT devices and operational technology (OT) in Turkish factories. Focus on proactive defense and cost-effective implementation.",
-        "mvp": "Cloud-based platform offering network traffic analysis and anomaly detection for a specific type of industrial protocol (e.g., Modbus/TCP) in 3-5 pilot manufacturing plants.",
-        "target": "Turkish industrial enterprises, critical infrastructure operators.",
-        "revenue": "Tiered subscription model based on number of connected devices, data volume, and level of service/support.",
-        "risks": "High stakes (physical impact of breaches), regulatory compliance, deep technical expertise required, competition from global players.",
-        "why_now": "Global rise in industrial cyber threats combined with Turkey's growing industrial digitization creates an urgent need for specialized security."
-      },
-      {
-        "name": "Gezgin AI",
-        "emoji": "🌍",
-        "oneLiner": "Personalized AI travel agent for Turkey & regional trips.",
-        "sector": "Travel Tech, AI, Mobile",
-        "score": 91,
-        "inspired_by": "Airbnb",
-        "real_example": "Airbnb - launching an AI travel agent in the first half of 2027",
-        "tr_status": "Turkey has a large domestic travel market and significant regional tourism, with a mobile-first population seeking personalized experiences.",
-        "tr_idea": "Create a mobile-first AI travel agent tailored for Turkish users, offering personalized itinerary planning, local activity recommendations, and budget optimization for domestic and nearby international travel. Focus on unique cultural experiences and cost efficiency.",
-        "mvp": "Mobile app where users input preferences (budget, interests, duration) and an AI generates a personalized itinerary, including transport and accommodation suggestions from local providers.",
-        "target": "Turkish individuals and families planning holidays or weekend trips within Turkey or to neighboring countries.",
-        "revenue": "Commission from bookings (flights, hotels, tours), premium subscription for advanced features/concierge service.",
-        "risks": "AI hallucination in recommendations, strong competition from existing OTAs, building trust with local providers.",
-        "why_now": "Mobile-first usage and demand for personalized, cost-effective travel experiences are high, aligning perfectly with AI agent capabilities."
-      },
-      {
-        "name": "Yerel Bağlantı",
-        "emoji": "🇹🇷",
-        "oneLiner": "Decentralized social platform for Turkish local communities.",
-        "sector": "Social Media, Web3, Community",
-        "score": 87,
-        "inspired_by": "Bluesky",
-        "real_example": "Bluesky - hit peak usage for the year on election night",
-        "tr_status": "Turkey's mobile-first population is highly active on social media, with a strong sense of community and desire for relevant local content.",
-        "tr_idea": "Launch a decentralized social media platform (e.g., based on AT Protocol like Bluesky) focusing on specific Turkish cities or interest groups, providing users with more control over content and data. It could integrate local news, events, and small business promotions.",
-        "mvp": "A federated social app for a single large Turkish city (e.g., Istanbul or Ankara), allowing users to post, follow local accounts, and discover city-specific events or discussions.",
-        "target": "Turkish city dwellers, hobby groups, and local businesses seeking community-driven engagement.",
-        "revenue": "Optional premium features (e.g., enhanced analytics for businesses), paid promotions for local events/businesses, community-driven monetization features.",
-        "risks": "User adoption challenges against established platforms, moderation issues, scaling decentralized infrastructure, technical complexity.",
-        "why_now": "Growing global interest in decentralized social media offers an opportunity to build locally relevant alternatives, leveraging Turkey's mobile-first user base and community spirit."
-      }
-    ]
-  },
-  {
     "date": "08 November 2026",
     "opportunities": [
       {
@@ -2547,6 +2462,91 @@
         "revenue": "Annual security audit and continuous monitoring contracts (ARR)",
         "risks": "High liability stakes if simulation tools inadvertently cause system downtimes.",
         "why_now": "High-profile attacks on global agencies highlight the immediate danger of automated AI threat actors targeting emerging economies."
+      }
+    ]
+  },
+  {
+    "date": "16 December 2026",
+    "opportunities": [
+      {
+        "name": "CargoDrone TR",
+        "emoji": "🛸",
+        "oneLiner": "Commercial drone logistics network for urban and regional delivery.",
+        "sector": "Logistics & Delivery",
+        "score": 88,
+        "inspired_by": "Morpheus",
+        "real_example": "Morpheus - €10.4M for 100 aircraft",
+        "tr_status": "Traffic congestion in Istanbul and massive e-commerce growth create huge delivery bottlenecks.",
+        "tr_idea": "Build a heavy-payload autonomous drone fleet for inter-city and traffic-heavy metropolitan deliveries. Partner with Turkish e-commerce giants like Trendyol and Hepsiburada for B2B middle-mile.",
+        "mvp": "Test route between two logistics hubs in Kocaeli and Istanbul using 3 heavy-lift cargo drones.",
+        "target": "E-commerce logistics operators and 3PL courier companies",
+        "revenue": "Pay-per-delivery and SLA-based monthly SaaS fleet access",
+        "risks": "Strict SHGM (Civil Aviation) regulations for autonomous flights over populated areas.",
+        "why_now": "Rapidly growing e-commerce and maturing drone manufacturing supply chain in Turkey."
+      },
+      {
+        "name": "AuditAI SaaS",
+        "emoji": "🔍",
+        "oneLiner": "Cost-effective AI model interpretability and hallucination auditing platform.",
+        "sector": "AI Infrastructure & Governance",
+        "score": 85,
+        "inspired_by": "Goodfire",
+        "real_example": "Goodfire - $200M at $2.1B valuation",
+        "tr_status": "Turkish enterprises are adopting generative AI rapidly but lack tools to understand internal model logic and costs.",
+        "tr_idea": "Develop a localized interpretability dashboard that explains AI model outputs and reduces token waste. Sell as a cost-saving SaaS to inflation-hit Turkish banks and holding companies.",
+        "mvp": "A web dashboard connecting to enterprise LLM APIs to audit prompt behavior and highlight wasted tokens.",
+        "target": "Enterprise CTOs, Turkish banks, and customer service heavy corporations",
+        "revenue": "Tiered software subscription based on API call volumes analyzed",
+        "risks": "Competing with native observability tools built directly into global foundation models.",
+        "why_now": "High inflation makes businesses desperate for software that cuts operational and AI infrastructure costs."
+      },
+      {
+        "name": "SheetFix AI",
+        "emoji": "📊",
+        "oneLiner": "AI-powered spreadsheet auditing and financial error correction tool.",
+        "sector": "Enterprise Productivity",
+        "score": 82,
+        "inspired_by": "IBM",
+        "real_example": "IBM - Fixed blind spot in Nvidia spreadsheet AI",
+        "tr_status": "SME finance teams in Turkey rely heavily on complex Excel models with high error risks.",
+        "tr_idea": "Create an AI assistant plugin that identifies hidden calculation blind spots in financial models. Market it as an essential error-preventer for CFOs managing volatile currency and inflation calculations.",
+        "mvp": "Excel add-in that scans sheets for logical formula errors and unverified assumptions.",
+        "target": "CFOs, financial controllers, and accounting firms in manufacturing hubs like Bursa and Izmir",
+        "revenue": "Per-seat monthly subscription fee",
+        "risks": "Low willingness to pay for plugins if free macro-based alternatives exist.",
+        "why_now": "Complex financial forecasting under high inflation makes spreadsheet accuracy critical."
+      },
+      {
+        "name": "AutoDrive TR",
+        "emoji": "🚗",
+        "oneLiner": "Affordable autonomous driving middleware for commercial transport vehicles.",
+        "sector": "Automotive & Mobility",
+        "score": 90,
+        "inspired_by": "Qualcomm",
+        "real_example": "Qualcomm - Bought aiMotive from Stellantis",
+        "tr_status": "Turkey has a massive automotive manufacturing base seeking local ADAS and autonomous software integration.",
+        "tr_idea": "Acquire or license modular self-driving software stacks tailored for Turkish commercial bus and truck manufacturers. Integrate with local automotive suppliers to cut R&D costs for OEMs.",
+        "mvp": "Lane-keeping and collision-avoidance software module tested on local Ford Otosan or Tofas chassis.",
+        "target": "Commercial vehicle manufacturers and municipal bus fleet operators",
+        "revenue": "License fee per vehicle deployed plus recurring software update fees",
+        "risks": "High R&D capital requirements and stringent automotive safety homologation standards.",
+        "why_now": "Global automotive companies are offloading internal self-driving projects, creating acquisition and partnership openings."
+      },
+      {
+        "name": "SecureTest Lab",
+        "emoji": "🛡️",
+        "oneLiner": "Automated security stress-testing and red-teaming lab for local apps.",
+        "sector": "Cybersecurity",
+        "score": 86,
+        "inspired_by": "Irregular",
+        "real_example": "Irregular - Tripled valuation to $1.5bn",
+        "tr_status": "Rising digitization in Turkish fintech and e-commerce makes continuous security validation critical.",
+        "tr_idea": "Launch an automated security testing lab that simulates zero-day exploits and continuous penetration tests. Offer continuous compliance auditing for KVKK and EU regulatory frameworks.",
+        "mvp": "Automated vulnerability scanner that stress-tests mobile banking APIs for hidden logic flaws.",
+        "target": "Turkish fintechs, payment gateways, and e-commerce platforms",
+        "revenue": "Annual security audit contracts and continuous monitoring subscription",
+        "risks": "Severe talent shortage of elite cybersecurity red-teamers in the local market.",
+        "why_now": "Global surge in cyber threats and tightening data privacy regulations in the region."
       }
     ]
   }
