@@ -1,90 +1,5 @@
 [
   {
-    "date": "10 November 2026",
-    "opportunities": [
-      {
-        "name": "Drone Logistics Network",
-        "emoji": "🚁",
-        "oneLiner": "Automated drone delivery for e-commerce and B2B logistics.",
-        "sector": "Logistics & Supply Chain",
-        "score": 90,
-        "inspired_by": "Zipline",
-        "real_example": "Zipline - $21.5B valuation as Walmart expands bet on drone delivery",
-        "tr_status": "E-commerce is booming (30%/yr), but existing logistics face high costs and congestion.",
-        "tr_idea": "Establish a network of autonomous drones for last-mile e-commerce delivery in dense urban areas and B2B urgent cargo. Initially focus on medical supplies or industrial parts.",
-        "mvp": "Pilot program with a single e-commerce partner for limited-range, specific product deliveries in a designated city zone.",
-        "target": "E-commerce platforms, manufacturing plants, hospitals, pharmaceutical distributors.",
-        "revenue": "Per-delivery fee, subscription for enterprise clients, platform access fees.",
-        "risks": "Regulatory hurdles, public acceptance, initial infrastructure costs, and weather dependency.",
-        "why_now": "Rapid e-commerce growth and high inflation necessitate cost-efficient and fast delivery solutions."
-      },
-      {
-        "name": "Multilingual AI Assistant for Business",
-        "emoji": "🗣️",
-        "oneLiner": "AI-powered multilingual assistant for Turkish business communication.",
-        "sector": "AI & Productivity Software",
-        "score": 88,
-        "inspired_by": "Otter AI",
-        "real_example": "Otter AI - can now follow conversations across 30+ languages",
-        "tr_status": "Turkey is mobile-first, with increasing international business interactions and a diverse linguistic landscape.",
-        "tr_idea": "Develop an AI assistant optimized for Turkish language and cultural nuances, providing real-time transcription, translation, and summarization for meetings and customer interactions. Focus on cost-saving for businesses.",
-        "mvp": "Web and mobile app offering real-time transcription and summary for online meetings (Turkish-English initial pair) with integrated task management.",
-        "target": "SMEs, export-oriented companies, tourism sector, multinational corporations operating in Turkey.",
-        "revenue": "SaaS subscription tiers (basic, premium, enterprise) based on usage and features.",
-        "risks": "Accuracy and nuance in translation, data privacy concerns, and competition from global AI solutions.",
-        "why_now": "High inflation drives demand for productivity tools, and global business requires seamless multilingual communication."
-      },
-      {
-        "name": "AI Inference Cost Optimization Platform",
-        "emoji": "⚡",
-        "oneLiner": "Reducing AI operational costs for Turkish enterprises.",
-        "sector": "AI Infrastructure & SaaS",
-        "score": 87,
-        "inspired_by": "Fal",
-        "real_example": "Fal - doubles its valuation to $16B as demand surges",
-        "tr_status": "Turkish enterprises are adopting AI but face high operational costs due to inflation and infrastructure.",
-        "tr_idea": "Provide a SaaS platform for optimizing AI inference costs for enterprises, offering efficient model serving, resource allocation, and token management to minimize expenditure. Tailor for local data residency needs.",
-        "mvp": "Cloud-based platform offering optimized inference for common LLM applications and machine learning models, demonstrating significant cost savings for pilot clients.",
-        "target": "Financial institutions, e-commerce giants, telecommunication companies, large enterprises with AI deployments.",
-        "revenue": "Usage-based billing (per inference/token), monthly platform subscription with tiered features, premium support.",
-        "risks": "High R&D investment, competing with established cloud providers, and convincing enterprises to switch infrastructure.",
-        "why_now": "Surging AI adoption combined with high inflation makes cost-saving in AI operations a critical need."
-      },
-      {
-        "name": "Open-Source AI Security & Compliance",
-        "emoji": "🛡️",
-        "oneLiner": "Platform for securing open-source AI models and ensuring compliance.",
-        "sector": "Cybersecurity & AI Governance",
-        "score": 85,
-        "inspired_by": "Hugging Face exec warns cyberattacks threaten open-source AI",
-        "real_example": "Hugging Face's policy chief on the costs, risks, and trade-offs of building on open source AI",
-        "tr_status": "Growing adoption of open-source AI in Turkey increases exposure to cyber threats and compliance risks.",
-        "tr_idea": "Develop a SaaS platform that scans and monitors open-source AI models for vulnerabilities, license compliance, and data privacy issues. Offer tools for secure deployment and auditing tailored to Turkish regulations.",
-        "mvp": "A security scanning tool that integrates with common open-source AI repositories to detect known vulnerabilities and license conflicts in deployed models.",
-        "target": "Startups, AI development teams, cybersecurity departments in large enterprises, government agencies.",
-        "revenue": "Subscription tiers based on scanning frequency, number of models, and advanced features (e.g., continuous monitoring).",
-        "risks": "Rapid evolution of AI vulnerabilities, difficulty in proving ROI to security-averse companies, and fierce global competition.",
-        "why_now": "Increased reliance on open-source AI, sophisticated cyberattacks, and rising awareness of AI governance risks."
-      },
-      {
-        "name": "AI Vision for Manufacturing Quality Control",
-        "emoji": "👁️",
-        "oneLiner": "AI-powered vision systems for automated quality control in factories.",
-        "sector": "Industrial AI & Robotics",
-        "score": 89,
-        "inspired_by": "Axiom Math",
-        "real_example": "Axiom Math wants to keep AI slop out of mathematics",
-        "tr_status": "Turkey has a strong manufacturing base, but efficiency and defect reduction are crucial due to inflation.",
-        "tr_idea": "Design and deploy AI-driven computer vision systems for real-time quality inspection on manufacturing assembly lines, reducing defects, waste, and manual inspection costs. Leverage Turkey's manufacturing expertise.",
-        "mvp": "A camera-based AI system trained to detect specific common defects (e.g., surface imperfections, missing components) on a single product type in a pilot factory.",
-        "target": "Automotive parts manufacturers, textile industry, food processing plants, electronics assembly facilities.",
-        "revenue": "Hardware sales/leasing, software subscription for AI models and analytics, maintenance and integration services.",
-        "risks": "High upfront costs, complex integration with existing production lines, and the need for extensive data for model training.",
-        "why_now": "Turkish manufacturing competitiveness, high inflation driving demand for efficiency, and maturing AI vision technology."
-      }
-    ]
-  },
-  {
     "date": "12 November 2026",
     "opportunities": [
       {
@@ -2547,6 +2462,91 @@
         "revenue": "Tiered monthly SaaS subscription per enterprise seat",
         "risks": "Unclear domestic AI regulations might slow down mandatory corporate adoption.",
         "why_now": "Industry bottlenecks have shifted from compute scarcity to governance and risk sign-off bottlenecks."
+      }
+    ]
+  },
+  {
+    "date": "20 December 2026",
+    "opportunities": [
+      {
+        "name": "Zıpka Kargo",
+        "emoji": "🛸",
+        "oneLiner": "Autonomous drone delivery for 30-minute e-commerce fulfillment in Turkey.",
+        "sector": "Logistics",
+        "score": 92,
+        "inspired_by": "Zipline",
+        "real_example": "Zipline - Partnering with Amazon for 2027 drone deliveries",
+        "tr_status": "Turkey's e-commerce is growing at 30% annually, creating severe last-mile urban traffic bottlenecks.",
+        "tr_idea": "Deploy medical and high-value e-commerce drone hubs in dense suburbs like Istanbul's Kadıköy. Partner with local giants like Trendyol for ultra-fast delivery.",
+        "mvp": "Mini-fleet of 5 delivery drones operating in a closed suburban test corridor with local pharmacy partners.",
+        "target": "E-commerce platforms and fast-moving retail chains",
+        "revenue": "Per-delivery SaaS fee plus enterprise subscription",
+        "risks": "Strict SHGM (Turkish DGCA) airspace regulations and high initial hardware capital expenditure.",
+        "why_now": "Amazon's 2027 adoption proves regulatory readiness globally, pushing Turkish authorities to modernize rules."
+      },
+      {
+        "name": "KuantumGüven",
+        "emoji": "🛡️",
+        "oneLiner": "Post-quantum encryption migration consultancy and automated middleware for Turkish banks.",
+        "sector": "Cybersecurity",
+        "score": 88,
+        "inspired_by": "Microsoft",
+        "real_example": "Microsoft - Moved its post-quantum encryption deadline forward to 2027",
+        "tr_status": "Turkey's banking and fintech sectors are highly digitized but increasingly targeted by sophisticated state-sponsored hackers.",
+        "tr_idea": "Build automated auditing tools to scan legacy codebases for vulnerable cryptographic algorithms. Offer compliance packages aligned with BDDK regulations.",
+        "mvp": "A lightweight SaaS scanner detecting weak cryptographic protocols in corporate GitHub repositories.",
+        "target": "Turkish commercial banks, fintechs, and large e-commerce platforms",
+        "revenue": "Annual software license plus professional migration services",
+        "risks": "Long enterprise sales cycles and lack of local post-quantum cryptography experts.",
+        "why_now": "Microsoft's aggressive 2027 deadline is forcing global compliance standards that Turkish multinationals must soon adopt."
+      },
+      {
+        "name": "ComputeKredi",
+        "emoji": "💻",
+        "oneLiner": "Asset-backed GPU financing marketplace for Turkish AI startups.",
+        "sector": "Fintech",
+        "score": 85,
+        "inspired_by": "Sharon AI",
+        "real_example": "Sharon AI - Borrowed $400M from Brookfield against GPUs at 12.67%",
+        "tr_status": "Turkish AI startups struggle with high interest rates and traditional banks that do not understand hardware asset valuation.",
+        "tr_idea": "Create a specialized equipment-financing platform where hardware assets act as direct collateral. Partner with international private credit funds looking for emerging market yield.",
+        "mvp": "A digital lending portal for AI hardware leasing with automated asset depreciation tracking.",
+        "target": "AI startups, GPU cloud providers, and data center operators in Turkey",
+        "revenue": "Origination fees and interest spread on loans",
+        "risks": "High Turkish inflation volatility and rapid hardware depreciation rates.",
+        "why_now": "Global GPU-backed debt structures are proving viable, opening doors for alternative financing in capital-starved emerging markets."
+      },
+      {
+        "name": "KentWiki",
+        "emoji": "🏙️",
+        "oneLiner": "Community-driven local knowledge hubs for Turkish metropolitan neighborhoods.",
+        "sector": "Media / SaaS",
+        "score": 80,
+        "inspired_by": "City Wikis",
+        "real_example": "Hacker News - City Wikis trend making the internet fun again",
+        "tr_status": "Turkey has hyper-local urban communities with strong neighborhood bonds, currently trapped in toxic social media feeds.",
+        "tr_idea": "Launch gamified, hyper-local wiki platforms for Istanbul, Ankara, and Izmir districts. Monetize through local merchant directories and community events.",
+        "mvp": "A localized wiki template for Kadıköy or Beşiktaş featuring hidden food spots, local history, and services.",
+        "target": "Urban residents, local SMBs, and municipal tourism boards",
+        "revenue": "Sponsored local listings and premium neighborhood analytics",
+        "risks": "Low initial user-generated content velocity and content moderation challenges.",
+        "why_now": "Global fatigue with algorithmic social media is driving demand for nostalgic, text-first community spaces."
+      },
+      {
+        "name": "VeriKoruma AI",
+        "emoji": "🔒",
+        "oneLiner": "Automated AI governance and risk sign-off workflow platform for enterprises.",
+        "sector": "Compliance SaaS",
+        "score": 87,
+        "inspired_by": "NOL8",
+        "real_example": "NOL8 CEO - AI governance stalls at risk sign-off, not compute",
+        "tr_status": "Turkish enterprises are rapidly adopting generative AI tools but face strict KVKK data privacy compliance bottlenecks.",
+        "tr_idea": "Provide a workflow management tool that automates compliance checks, model bias testing, and legal sign-offs for enterprise AI deployments.",
+        "mvp": "A basic approval dashboard integrating with OpenAI/Anthropic enterprise APIs to log prompts and audit risk.",
+        "target": "Turkish holding companies, telecommunication firms, and large hospital groups",
+        "revenue": "Tiered monthly SaaS subscription based on active AI user seats",
+        "risks": "Regulatory framework shifts and competition from global enterprise software giants.",
+        "why_now": "AI governance bottlenecks have shifted from raw compute availability to risk approval bottlenecks."
       }
     ]
   }
