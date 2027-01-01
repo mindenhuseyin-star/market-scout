@@ -1,90 +1,5 @@
 [
   {
-    "date": "16 November 2026",
-    "opportunities": [
-      {
-        "name": "AI-Native SME CRM",
-        "emoji": "📈",
-        "oneLiner": "AI-powered, affordable CRM for Turkish SMEs",
-        "sector": "Enterprise Software, SaaS",
-        "score": 90,
-        "inspired_by": "Freshworks alums raise $53M to take on Salesforce, HubSpot with AI-native CRM",
-        "real_example": "AI-native CRM startup (unnamed) - $53M raised",
-        "tr_status": "Turkish SMEs need cost-effective, efficient tools to navigate high inflation.",
-        "tr_idea": "Develop a mobile-first, AI-native CRM tailored for Turkish SMEs to automate sales, marketing, and customer service. Focus on ease of use and local integrations.",
-        "mvp": "Basic contact/lead management, AI for automated follow-ups and lead scoring, mobile app.",
-        "target": "Small to medium-sized businesses across various sectors in Turkey.",
-        "revenue": "Tiered SaaS subscription model, premium features.",
-        "risks": "Fierce competition, user adoption curve, data privacy regulations.",
-        "why_now": "High inflation drives demand for cost-saving efficiency tools in a mobile-first market."
-      },
-      {
-        "name": "AI Creator Engagement Platform",
-        "emoji": "🤳",
-        "oneLiner": "AI automates influencer discovery and outreach for brands",
-        "sector": "AdTech, Creator Economy",
-        "score": 88,
-        "inspired_by": "Nectar launches an AI agent to automate creator discovery and outreach for brands",
-        "real_example": "Nectar - AI agent for creator discovery/outreach",
-        "tr_status": "Turkey has a rapidly growing creator economy and e-commerce market.",
-        "tr_idea": "Create an AI-driven platform for Turkish brands to find, analyze, and engage with local content creators efficiently. Emphasize localized audience insights.",
-        "mvp": "Creator database with AI-matched suggestions, campaign management tools, basic analytics.",
-        "target": "Turkish brands, marketing agencies, e-commerce businesses.",
-        "revenue": "Subscription-based for brands/agencies, commission on successful collaborations.",
-        "risks": "Data access from social media, ensuring AI accuracy, retaining creators on platform.",
-        "why_now": "Exploding e-commerce and influencer marketing scene in mobile-first Turkey."
-      },
-      {
-        "name": "AI Geothermal & Green Energy Solutions",
-        "emoji": "🌍",
-        "oneLiner": "AI for energy efficiency in Turkish enterprise buildings",
-        "sector": "CleanTech, Industrial IoT",
-        "score": 87,
-        "inspired_by": "Bedrock Energy raises $24M to build more AI-enabled geothermal drill rigs for enterprise buildings",
-        "real_example": "Bedrock Energy - $24M for AI-enabled geothermal rigs",
-        "tr_status": "Increasing focus on sustainability and high energy costs drive demand for efficiency.",
-        "tr_idea": "Adapt AI-enabled geothermal and smart building energy management systems for Turkish enterprise buildings and industrial facilities. Leverage local manufacturing.",
-        "mvp": "Pilot project for an industrial facility with AI-driven energy monitoring and optimization.",
-        "target": "Large enterprise buildings, factories, hotel chains, public institutions.",
-        "revenue": "Project installation fees, long-term maintenance/SaaS for energy optimization.",
-        "risks": "High capital costs, technical expertise shortage, regulatory complexities.",
-        "why_now": "National drive for energy independence, high energy costs, and a strong manufacturing base."
-      },
-      {
-        "name": "AI Mobile Photo Studio",
-        "emoji": "📸",
-        "oneLiner": "Transform everyday photos into professional shots with AI",
-        "sector": "Consumer AI, Creative Tools",
-        "score": 92,
-        "inspired_by": "Phota Labs uses AI to turn everyday photos into professional-looking shots",
-        "real_example": "Phota Labs - AI for professional photo enhancement",
-        "tr_status": "A massive mobile-first population, especially small e-commerce sellers needing quality visuals.",
-        "tr_idea": "Develop a mobile app that uses AI to instantly enhance photos, remove backgrounds, and create professional-looking product or profile images. Tailor templates for local needs.",
-        "mvp": "AI background removal, basic object enhancement, social media/e-commerce templates.",
-        "target": "Small e-commerce businesses, social media users, real estate agents, content creators.",
-        "revenue": "Freemium model, subscription for advanced features, in-app purchases.",
-        "risks": "Competition from global apps, maintaining AI quality, user subscription fatigue.",
-        "why_now": "Booming e-commerce and social media require high-quality visuals easily and affordably."
-      },
-      {
-        "name": "AI Turkish Travel Assistant",
-        "emoji": "🗺️",
-        "oneLiner": "Personalized AI travel planning for Turkey's unique destinations",
-        "sector": "TravelTech, Consumer AI",
-        "score": 89,
-        "inspired_by": "OpenAI acquires Odessia, travel startup created by Sonder founder",
-        "real_example": "Odessia (acquired by OpenAI) - AI travel startup",
-        "tr_status": "Strong domestic and international tourism, high mobile usage, demand for personalized experiences.",
-        "tr_idea": "Create an AI-powered travel assistant app for Turkey, offering hyper-personalized itineraries, real-time local insights, and booking integrations for unique Turkish experiences.",
-        "mvp": "AI chatbot for local recommendations, integration with domestic flight/hotel APIs, basic itinerary builder.",
-        "target": "Turkish domestic travelers, inbound tourists to Turkey, small local tour operators.",
-        "revenue": "Affiliate commissions from bookings, premium subscription for advanced planning features.",
-        "risks": "Data accuracy for local businesses, integration with diverse booking platforms, trust in AI recommendations.",
-        "why_now": "High mobile penetration, booming tourism sector, and demand for efficient, tailored travel experiences."
-      }
-    ]
-  },
-  {
     "date": "18 November 2026",
     "opportunities": [
       {
@@ -2547,6 +2462,91 @@
         "revenue": "Monthly SaaS subscription based on number of active store POS terminals",
         "risks": "Fierce competition from global managed security service providers.",
         "why_now": "High-profile billion-dollar retail cyber losses demonstrate that a single breach can bankrupt operations."
+      }
+    ]
+  },
+  {
+    "date": "01 January 2027",
+    "opportunities": [
+      {
+        "name": "TurkCloudSat",
+        "emoji": "🛰️",
+        "oneLiner": "Low-cost Turkish satellite constellation for regional IoT connectivity.",
+        "sector": "Space Tech",
+        "score": 82,
+        "inspired_by": "Starcloud",
+        "real_example": "Starcloud - planning 88,000 AI satellites",
+        "tr_status": "Turkey has growing indigenous satellite manufacturing capabilities via TUSAŞ and Tubitak UZAY.",
+        "tr_idea": "Build a localized micro-satellite network tailored for Turkish agriculture, logistics, and border security telemetry. Offers an affordable alternative to global mega-constellations.",
+        "mvp": "Deploy a single test nano-satellite providing basic IoT data relay for agricultural machinery in Central Anatolia.",
+        "target": "Turkish agricultural conglomerates, logistics fleets, and state defense agencies",
+        "revenue": "SaaS subscription per connected IoT device",
+        "risks": "High initial capital expenditure and strict regulatory launch approvals.",
+        "why_now": "Global satellite scaling trends combined with Turkey's rising space manufacturing maturity make localized constellations viable."
+      },
+      {
+        "name": "AnadoluSafe AI",
+        "emoji": "🛡️",
+        "oneLiner": "Automated KVKK and cybersecurity audit platform for Turkish enterprises.",
+        "sector": "Cybersecurity",
+        "score": 90,
+        "inspired_by": "iCIMS",
+        "real_example": "iCIMS - hiring platform break-in affecting 190,000 ads",
+        "tr_status": "Turkish companies face strict KVKK regulations and rising ransomware attacks targeting HR and customer databases.",
+        "tr_idea": "Deploy an AI-powered compliance and threat-detection auditor that continuously scans HR, payroll, and e-commerce platforms for data leaks. It specifically automates KVKK breach reporting and remediation workflows.",
+        "mvp": "Automated vulnerability scanner focusing on HR software endpoints and database misconfigurations.",
+        "target": "Medium to large Turkish enterprises and holding companies",
+        "revenue": "Tiered monthly SaaS subscription based on data volume and employee count",
+        "risks": "Intense competition from established global cybersecurity vendors entering the Turkish market.",
+        "why_now": "Recent high-profile platform breaches globally and locally have spiked enterprise demand for automated security audits."
+      },
+      {
+        "name": "SiberGıda Guard",
+        "emoji": "🌾",
+        "oneLiner": "Supply chain security and aid card data protector for Turkish agriculture.",
+        "sector": "AgTech / GovTech",
+        "score": 85,
+        "inspired_by": "Virginia Food Aid Cyber Emergency",
+        "real_example": "Virginia cyber emergency - hackers reach food aid card data",
+        "tr_status": "Turkey's municipal social aid cards and agricultural cooperatives handle millions of sensitive transaction data points.",
+        "tr_idea": "Create an encrypted ledger and security gateway for municipal social assistance cards and agricultural cooperative databases. Prevents cyber intrusions and protects vulnerable beneficiary records.",
+        "mvp": "Middleware API proxy providing tokenized security for municipal aid distribution cards.",
+        "target": "Turkish municipalities, metropolitan cities, and agricultural cooperatives (Tarım Kredi)",
+        "revenue": "B2B software licensing and per-transaction security fee",
+        "risks": "Bureaucratic sales cycles and heavy reliance on municipal procurement tenders.",
+        "why_now": "Recent state-level cyberattacks on food aid infrastructure highlight the urgent need for dedicated public sector security."
+      },
+      {
+        "name": "MaliyetOpt",
+        "emoji": "📉",
+        "oneLiner": "AI-driven operational cost-cutting SaaS for inflationary Turkish markets.",
+        "sector": "Enterprise SaaS",
+        "score": 88,
+        "inspired_by": "OpenAI Codex",
+        "real_example": "OpenAI - Codex app privacy leak issue",
+        "tr_status": "High inflation in Turkey forces businesses to ruthlessly optimize software, cloud, and operational expenses.",
+        "tr_idea": "Launch an AI copilot that audits enterprise codebases, cloud resource usage, and software subscriptions to eliminate waste. It automatically optimizes cloud bills and development inefficiencies.",
+        "mvp": "Cloud infrastructure cost analyzer with automated resource-trimming recommendations.",
+        "target": "Turkish e-commerce companies, fintechs, and software development agencies",
+        "revenue": "Percentage of verified cost savings achieved",
+        "risks": "Clients may hesitate to grant deep infrastructure access to a local startup.",
+        "why_now": "Persistent inflation makes cost-saving software essential for survival among Turkish SMEs."
+      },
+      {
+        "name": "SkyControl TR",
+        "emoji": "✈️",
+        "oneLiner": "AI-powered air traffic management and drone logistics tool for Turkey.",
+        "sector": "Aviation Tech",
+        "score": 83,
+        "inspired_by": "FAA / AI start-up",
+        "real_example": "FAA - option on 10% of AI start-up behind air traffic tool",
+        "tr_status": "Turkey's booming drone manufacturing sector (Baykar, TUSAŞ) requires advanced domestic airspace management.",
+        "tr_idea": "Develop an AI-driven air traffic coordination tool for commercial drone delivery and regional airports. Partner with state aviation authorities to license the technology locally.",
+        "mvp": "Airspace visualization and collision-warning dashboard for commercial drone operators.",
+        "target": "General Directorate of State Airports Authority (DHMI) and major Turkish drone delivery startups",
+        "revenue": "Government procurement contract and usage-based licensing per managed flight",
+        "risks": "High regulatory barriers and dependence on state aviation policy decisions.",
+        "why_now": "Global aviation authorities actively adopting AI tool partnerships creates a clear regulatory precedent for Turkey."
       }
     ]
   }
